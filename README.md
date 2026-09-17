@@ -37,12 +37,12 @@ The benchmark is currently under construction.
 
 ## Team
 
-- Member 1:
-- Member 2:
-- Member 3:
-- Member 4:
-- Member 5:
-- Member 6:
+- Member 1:陈振国
+- Member 2:王康杰
+- Member 3:王佳源
+- Member 4:刘星辰
+- Member 5:张桓鸣
+- Member 6:纪淳皓
 
 ## License
 
