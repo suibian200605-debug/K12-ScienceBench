@@ -1,0 +1,30 @@
+[
+  {
+    "filename": "K12-ScienceBench-evidence-01-of-04.zip",
+    "bytes": 662761907,
+    "sha256": "0ae94118a31aa7c04674ad7b480e98d52cc05129a209af51ed6a6b030ea717ca",
+    "files": 582,
+    "url": "https://github.com/suibian200605-debug/K12-ScienceBench/releases/download/v0.1.0-snapshot-20261128/K12-ScienceBench-evidence-01-of-04.zip"
+  },
+  {
+    "filename": "K12-ScienceBench-evidence-02-of-04.zip",
+    "bytes": 663897247,
+    "sha256": "9592f024e805034764a81c412ad6f99e0eb497f4b7da1fef126ba1c21e333a42",
+    "files": 642,
+    "url": "https://github.com/suibian200605-debug/K12-ScienceBench/releases/download/v0.1.0-snapshot-20261128/K12-ScienceBench-evidence-02-of-04.zip"
+  },
+  {
+    "filename": "K12-ScienceBench-evidence-03-of-04.zip",
+    "bytes": 662634859,
+    "sha256": "859a24636544c7c4c5a86e963afd79f998e32ee6013495fc1939f49da4cc1267",
+    "files": 668,
+    "url": "https://github.com/suibian200605-debug/K12-ScienceBench/releases/download/v0.1.0-snapshot-20261128/K12-ScienceBench-evidence-03-of-04.zip"
+  },
+  {
+    "filename": "K12-ScienceBench-evidence-04-of-04.zip",
+    "bytes": 567640922,
+    "sha256": "4ebb4e92b6a55cde9158013ba1f064ca6f7219fe129c3fb722e4d6dcc2c9516a",
+    "files": 550,
+    "url": "https://github.com/suibian200605-debug/K12-ScienceBench/releases/download/v0.1.0-snapshot-20261128/K12-ScienceBench-evidence-04-of-04.zip"
+  }
+]

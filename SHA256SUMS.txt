@@ -1,0 +1,6 @@
+0ae94118a31aa7c04674ad7b480e98d52cc05129a209af51ed6a6b030ea717ca  K12-ScienceBench-evidence-01-of-04.zip
+9592f024e805034764a81c412ad6f99e0eb497f4b7da1fef126ba1c21e333a42  K12-ScienceBench-evidence-02-of-04.zip
+859a24636544c7c4c5a86e963afd79f998e32ee6013495fc1939f49da4cc1267  K12-ScienceBench-evidence-03-of-04.zip
+4ebb4e92b6a55cde9158013ba1f064ca6f7219fe129c3fb722e4d6dcc2c9516a  K12-ScienceBench-evidence-04-of-04.zip
+cd65b7cc37d130d08cd6123271eed374cebacd31d0734e627e10d837fff2dd2a  K12-ScienceBench-submission-20261128.zip
+7f19fd59829af98357e42230ee326708fa935555c390e5aad7fe53f219805d9d  K12-ScienceBench-raw-metadata-20261128.zip

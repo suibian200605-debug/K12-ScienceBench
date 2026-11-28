@@ -1,0 +1,359 @@
+{
+  "scope": "Original crawler assets.json, attachments.json and pages.json bytes selected by current 2981-record inventory",
+  "logs": [
+    {
+      "original_project_path": "outputs/crawler-only/answer-runs/20261127T084418Z/assets.json",
+      "package_path": "raw/logs/outputs/crawler-only/answer-runs/20261127T084418Z/assets.json",
+      "sha256": "61d0a3ea5d10d494fa5258b7805356ede4134b60dfd8a81c544a48e71cd3635e",
+      "bytes": 53232
+    },
+    {
+      "original_project_path": "outputs/crawler-only/answer-runs/20261127T084418Z/pages.json",
+      "package_path": "raw/logs/outputs/crawler-only/answer-runs/20261127T084418Z/pages.json",
+      "sha256": "5b6c61f87a0e840b8a2d035ea2d8c901d2e8da95866b0a71105f446f320d8314",
+      "bytes": 22104
+    },
+    {
+      "original_project_path": "outputs/crawler-only/expansion-runs/20261112T003543524460Z/assets.json",
+      "package_path": "raw/logs/outputs/crawler-only/expansion-runs/20261112T003543524460Z/assets.json",
+      "sha256": "1d6593fbb23a830a1c133a2a2d963ca316b97a4e59a8a904bb7048f8a5f086b9",
+      "bytes": 12272
+    },
+    {
+      "original_project_path": "outputs/crawler-only/expansion-runs/20261112T003543524460Z/pages.json",
+      "package_path": "raw/logs/outputs/crawler-only/expansion-runs/20261112T003543524460Z/pages.json",
+      "sha256": "ee1740fc6e4857b1dfec709309d1eca4b5d9d9f7e98d189e3f5c514bd5c5ce3d",
+      "bytes": 14355
+    },
+    {
+      "original_project_path": "outputs/crawler-only/runs/20261015T015213692748Z/pages.json",
+      "package_path": "raw/logs/outputs/crawler-only/runs/20261015T015213692748Z/pages.json",
+      "sha256": "2a531c19730501077d1eca53668efceed69e7b01826884cfeaecb097e1cc4099",
+      "bytes": 3264
+    },
+    {
+      "original_project_path": "outputs/crawler-only/runs/20261015T015648506638Z/attachments.json",
+      "package_path": "raw/logs/outputs/crawler-only/runs/20261015T015648506638Z/attachments.json",
+      "sha256": "d8e6dcd79acc8be2b65b34daf3502878b187c652df7f26906c3e69cafd814750",
+      "bytes": 23393
+    },
+    {
+      "original_project_path": "outputs/crawler-only/school-runs/20261114T094334Z/assets.json",
+      "package_path": "raw/logs/outputs/crawler-only/school-runs/20261114T094334Z/assets.json",
+      "sha256": "8a73e484bc8e710e6213bed1035a6c4e99a45e92da4dd0e30ad9463b44e9220e",
+      "bytes": 155747
+    },
+    {
+      "original_project_path": "outputs/crawler-only/school-runs/20261114T094334Z/pages.json",
+      "package_path": "raw/logs/outputs/crawler-only/school-runs/20261114T094334Z/pages.json",
+      "sha256": "4095e0209cfff0ea380f9955c51be318a75c000afa3f1c87a9bfc6d17e13f10e",
+      "bytes": 112773
+    },
+    {
+      "original_project_path": "outputs/crawler-only/school-runs/20261114T095111Z/assets.json",
+      "package_path": "raw/logs/outputs/crawler-only/school-runs/20261114T095111Z/assets.json",
+      "sha256": "4316b6ef0fa7c1e508170d5bbc4d42134e44bb31071e2e5e92e0d3d9d69fc117",
+      "bytes": 29932
+    },
+    {
+      "original_project_path": "outputs/crawler-only/school-runs/20261114T095111Z/pages.json",
+      "package_path": "raw/logs/outputs/crawler-only/school-runs/20261114T095111Z/pages.json",
+      "sha256": "8733613d9bb6118bb19cae7f76d114518640eba0d7cd23dd8a61520e8404c178",
+      "bytes": 30611
+    },
+    {
+      "original_project_path": "outputs/crawler-only/school-runs/20261114T095432Z/assets.json",
+      "package_path": "raw/logs/outputs/crawler-only/school-runs/20261114T095432Z/assets.json",
+      "sha256": "bb4af9bb4f6d278e2bde14892935d0d6e668bfac95dde62708c3a4df4b125e73",
+      "bytes": 30581
+    },
+    {
+      "original_project_path": "outputs/crawler-only/school-runs/20261114T095432Z/pages.json",
+      "package_path": "raw/logs/outputs/crawler-only/school-runs/20261114T095432Z/pages.json",
+      "sha256": "ba9cfec94bfe3b11b4f09b075c110f981019a60555e40767214420613968ad3b",
+      "bytes": 73281
+    },
+    {
+      "original_project_path": "outputs/crawler-only/school-runs/20261127T033947Z/pages.json",
+      "package_path": "raw/logs/outputs/crawler-only/school-runs/20261127T033947Z/pages.json",
+      "sha256": "fd88b65f3822011ec1bd751cf65290a048b403ed25a6e2f1bcdead12ed96be67",
+      "bytes": 14221
+    },
+    {
+      "original_project_path": "outputs/crawler-only/school-runs/20261127T034402Z/assets.json",
+      "package_path": "raw/logs/outputs/crawler-only/school-runs/20261127T034402Z/assets.json",
+      "sha256": "f86f1ad614ba099a16444b768b30a9a57c4c6702d1f6df20c0b6debfc8659e85",
+      "bytes": 14644
+    },
+    {
+      "original_project_path": "outputs/crawler-only/school-runs/20261127T034402Z/pages.json",
+      "package_path": "raw/logs/outputs/crawler-only/school-runs/20261127T034402Z/pages.json",
+      "sha256": "33234cf44a7e7edbce8fb820a220c059c1ebbf1bc032612b13d9e665c4f909c0",
+      "bytes": 18526
+    },
+    {
+      "original_project_path": "outputs/crawler-only/school-runs/20261127T084811Z/assets.json",
+      "package_path": "raw/logs/outputs/crawler-only/school-runs/20261127T084811Z/assets.json",
+      "sha256": "819a4ced1cff0e18a0b7747edd84227aba089413aa5b8c186894cf495aade262",
+      "bytes": 30286
+    },
+    {
+      "original_project_path": "outputs/crawler-only/school-runs/20261127T084811Z/pages.json",
+      "package_path": "raw/logs/outputs/crawler-only/school-runs/20261127T084811Z/pages.json",
+      "sha256": "8861af9c678f9a809ad99a817b92ed18d4ff13906392e423bf92cf70e76582c0",
+      "bytes": 18871
+    },
+    {
+      "original_project_path": "outputs/crawler-only/school-runs/20261127T135823Z/pages.json",
+      "package_path": "raw/logs/outputs/crawler-only/school-runs/20261127T135823Z/pages.json",
+      "sha256": "9104718b49cad4729b1a925bfcec4987669a74701c54b85e2f581887dce08d48",
+      "bytes": 18990
+    },
+    {
+      "original_project_path": "outputs/crawler-only/school-runs/20261127T140242Z/pages.json",
+      "package_path": "raw/logs/outputs/crawler-only/school-runs/20261127T140242Z/pages.json",
+      "sha256": "72bc66a541126817268763e718bba7f84a213982bab840a7cee6affa36575c6e",
+      "bytes": 20795
+    },
+    {
+      "original_project_path": "outputs/crawler-only/school-runs/rendered-active-word/assets.json",
+      "package_path": "raw/logs/outputs/crawler-only/school-runs/rendered-active-word/assets.json",
+      "sha256": "4498abebc470adc4281e83f2a93801330421a62efe8ef6687a4af8e4258ce794",
+      "bytes": 7599
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler-ready/runs/20261112T004134439644Z/assets.json",
+      "package_path": "raw/logs/outputs/mainland-crawler-ready/runs/20261112T004134439644Z/assets.json",
+      "sha256": "3e386cca7153f1805ad305b026cb1c5952263b5f45ed310eaa70793f60b7d3b4",
+      "bytes": 5568
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler-ready/runs/20261112T004134439644Z/pages.json",
+      "package_path": "raw/logs/outputs/mainland-crawler-ready/runs/20261112T004134439644Z/pages.json",
+      "sha256": "53a0c3cc0aff82699a2ea5c11eba830332760038c3c7c92103fad140c37d69e2",
+      "bytes": 7743
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler-ready/runs/20261112T004644153651Z/assets.json",
+      "package_path": "raw/logs/outputs/mainland-crawler-ready/runs/20261112T004644153651Z/assets.json",
+      "sha256": "a05b92db5923522fa78c897e0e07a2e1e658bd4bcb4521f370d54851cb4f23b0",
+      "bytes": 35246
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler-ready/runs/20261112T004644153651Z/pages.json",
+      "package_path": "raw/logs/outputs/mainland-crawler-ready/runs/20261112T004644153651Z/pages.json",
+      "sha256": "528f9a7e59e995b2fd11b82de0f69e78911b9c7aa9a275dc4fc50cbf33c8ba0c",
+      "bytes": 40109
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261113T111456997534Z/assets.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261113T111456997534Z/assets.json",
+      "sha256": "3db69896665467ff4fcac751787920c1a3487d75a9e4c63014efb664d2c43e35",
+      "bytes": 9847
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261113T111456997534Z/pages.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261113T111456997534Z/pages.json",
+      "sha256": "4304ee0b6cb3d4f7a6ad40f9efdd3fc9ad75a0c375c2a1d32801a2e63adf8e76",
+      "bytes": 10743
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261113T134138018040Z/assets.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261113T134138018040Z/assets.json",
+      "sha256": "0c4b1425025821a852cb70c9ce4b7e59466bc0238258f9ecb5ac392175c844ce",
+      "bytes": 38803
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261113T134138018040Z/pages.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261113T134138018040Z/pages.json",
+      "sha256": "823609f31aed180dd2138ea6f71714b600c1344fd2b1e1f85a1f1c7e5b46cc2e",
+      "bytes": 42275
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261114T031938474834Z/assets.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261114T031938474834Z/assets.json",
+      "sha256": "8af2b1e23d37e2bb3809c1cf18c48fc5f84372b88704426becb5e9d6ca43cc2d",
+      "bytes": 17603
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261114T031938474834Z/pages.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261114T031938474834Z/pages.json",
+      "sha256": "43cd063d4b40566b1fba63d5d2e07ab66d083fc7920c3da5794f0a631a5c3341",
+      "bytes": 19489
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261114T032154416135Z/assets.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261114T032154416135Z/assets.json",
+      "sha256": "71f9bf13b9930eceb8ba991dcda266a9e0849491fd1a2f1f467b31017aa1da33",
+      "bytes": 620
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261114T092254560171Z/assets.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261114T092254560171Z/assets.json",
+      "sha256": "c1f881e1937dce47c52e588b9221f51675ff84925757b95875a457586af1e037",
+      "bytes": 22939
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261114T092254560171Z/pages.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261114T092254560171Z/pages.json",
+      "sha256": "ab407d47539ed472017f0eb4f607a8f2d32ef0f91a639a848b36b1681ba5ea7a",
+      "bytes": 26367
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261114T094713541848Z/assets.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261114T094713541848Z/assets.json",
+      "sha256": "e8345648259e4dbaa990497a8e11e494fa50e0a41863e8c1e6fcee7e751cac1f",
+      "bytes": 40910
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261114T094713541848Z/pages.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261114T094713541848Z/pages.json",
+      "sha256": "1a598a70365b922de081f963584ef3c36e41ac9102cb207f564f02f923320ed2",
+      "bytes": 44607
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261114T100339742435Z/assets.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261114T100339742435Z/assets.json",
+      "sha256": "9a126e19be448f95d971a2a717727bf4bde80561fc7d99aedf0f0d9b74db93f6",
+      "bytes": 27311
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261114T100339742435Z/pages.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261114T100339742435Z/pages.json",
+      "sha256": "5919265b92cab98b50d2735899bd84a2462ff96041ecbc8044cf2caf88565e23",
+      "bytes": 29778
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261114T102120901867Z/assets.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261114T102120901867Z/assets.json",
+      "sha256": "941e2a220d91f9447a0f1b3baf667c3ee49f8e5ee6c82481f064fe1e05c1b5a4",
+      "bytes": 41757
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261114T102120901867Z/pages.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261114T102120901867Z/pages.json",
+      "sha256": "cff23c1db0f606a914a54dc474e231957ab80782fd1dbcb351f494239839dc1f",
+      "bytes": 54286
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261114T104708324342Z/assets.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261114T104708324342Z/assets.json",
+      "sha256": "7e7e801ba533e45889b294c6cbb7828f15a9e14105421121d9db1c46ba997757",
+      "bytes": 52621
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261114T104708324342Z/pages.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261114T104708324342Z/pages.json",
+      "sha256": "453f18e8d5d7e455fe2e295c6bb6f1487897c44df93c12fdb88ec3a56a5a1945",
+      "bytes": 57382
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261114T111517154538Z/assets.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261114T111517154538Z/assets.json",
+      "sha256": "9989847f72dcddd465372a3153af16c7980ea31a55c4b54026a971880ac513db",
+      "bytes": 40892
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261114T111517154538Z/pages.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261114T111517154538Z/pages.json",
+      "sha256": "5933edd5bfea83694b893a49a63e240977186d27208741984757f1227e1471dc",
+      "bytes": 45939
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261114T112541995537Z/assets.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261114T112541995537Z/assets.json",
+      "sha256": "46c9f434dce0b8b024daa2071fd3d8e85e99d0258306a7c92a5e912c9b311782",
+      "bytes": 16076
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261114T112541995537Z/pages.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261114T112541995537Z/pages.json",
+      "sha256": "aa8771ebc0418c4a60cbba2b7610c2aa44cf20991cfadc008676b42938bc0bb4",
+      "bytes": 17536
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261114T112920831842Z/assets.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261114T112920831842Z/assets.json",
+      "sha256": "6ffc46a9f835cb75df8e7ebc7c8d3d0e4123c7d469c1a231cdc955af462eba9b",
+      "bytes": 13701
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261114T112920831842Z/pages.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261114T112920831842Z/pages.json",
+      "sha256": "e6d509d308281116a170adf1b893b47b19d7d46336966d0ed6125f893b8932ca",
+      "bytes": 10054
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261114T113212203220Z/assets.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261114T113212203220Z/assets.json",
+      "sha256": "5a36d059fed7e984e0ed86762af6185d637ebf173c95eb1ba9a499ec7cc9d203",
+      "bytes": 31560
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261114T113212203220Z/pages.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261114T113212203220Z/pages.json",
+      "sha256": "0c6d37c95b4a39141dfe8f54efa6a4bdfe19256e419010fa2c88ccac399de0f6",
+      "bytes": 33779
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261114T114743848614Z/assets.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261114T114743848614Z/assets.json",
+      "sha256": "66a849fdcf6a4396465c498f1763fc3ee3294172eb9dfa91e2f2482ee020a936",
+      "bytes": 14807
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261114T114743848614Z/pages.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261114T114743848614Z/pages.json",
+      "sha256": "65005420a48b0b729b7ec38042c75ed5674a1f24722b154931d522a06023b133",
+      "bytes": 16139
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261114T115025281475Z/assets.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261114T115025281475Z/assets.json",
+      "sha256": "24cf9c98cc134de338a52d3de59d7003cfd26dd72dadca90b0711a834f8f8286",
+      "bytes": 10104
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261114T115025281475Z/pages.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261114T115025281475Z/pages.json",
+      "sha256": "77557e0148d741643c8d26130cb0c23c665859d6935c939b154454fb8042c2fb",
+      "bytes": 12892
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261114T115622784848Z/assets.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261114T115622784848Z/assets.json",
+      "sha256": "d12e588a6da309ec555037135c1049475c770938c95e5980952f32aae1f8b994",
+      "bytes": 18727
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261114T115622784848Z/pages.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261114T115622784848Z/pages.json",
+      "sha256": "05ebf76e81a66e3f98a720bc02892a9af4efb9703bb539511fc9ce6c1e0f23b3",
+      "bytes": 6485
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261114T115933403001Z/pages.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261114T115933403001Z/pages.json",
+      "sha256": "dc625aa73914c4fb6e91e73f762f2fe5a9a074dcc553f31824ffe70d74f420c1",
+      "bytes": 18238
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261114T120336763771Z/pages.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261114T120336763771Z/pages.json",
+      "sha256": "84ae0b72bc488d6d4920da1c4a2bfd84052ec83ee09c60823c772def3e0581f9",
+      "bytes": 22977
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261114T122526432740Z/pages.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261114T122526432740Z/pages.json",
+      "sha256": "d769a90184065d79cbcfeee70b0e4f041615193871f1485b58482fe77a02697b",
+      "bytes": 7928
+    },
+    {
+      "original_project_path": "outputs/mainland-crawler/runs/20261114T122939766861Z/pages.json",
+      "package_path": "raw/logs/outputs/mainland-crawler/runs/20261114T122939766861Z/pages.json",
+      "sha256": "89aaea7b88be3e2ccbcd60879162b9bc755feb1d9d9e7098872067f08352bdd6",
+      "bytes": 2826
+    }
+  ]
+}

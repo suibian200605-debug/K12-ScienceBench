@@ -1,0 +1,39 @@
+{
+  "result": "PASS",
+  "archive": "outputs/github-submission-20261128/releases/K12-ScienceBench-raw-metadata-20261128.zip",
+  "archive_bytes": 17136318,
+  "archive_mib": 16.342,
+  "sha256": "7f19fd59829af98357e42230ee326708fa935555c390e5aad7fe53f219805d9d",
+  "entry_count": 559,
+  "zip_crc": "PASS",
+  "raw_assets_embedded": 0,
+  "original_binary_assets_reused_from_evidence": 509,
+  "original_html_embedded": 496,
+  "crawler_logs_embedded": 59,
+  "checks": {
+    "inventory_only": {
+      "result": "PASS",
+      "scope": "HTML/log inventory only; original binary attachments NOT byte-verified",
+      "html_files_verified": 496,
+      "crawler_logs_verified": 59,
+      "original_assets_declared": 509,
+      "original_assets_byte_verified_in_evidence": 0,
+      "existing_raw_assets_verified": 0,
+      "raw_assets_restored": 0,
+      "error_count": 0,
+      "errors": []
+    },
+    "verify_only": {
+      "result": "PASS",
+      "scope": "HTML/logs and original binary bytes verified in evidence; no files restored",
+      "html_files_verified": 496,
+      "crawler_logs_verified": 59,
+      "original_assets_declared": 509,
+      "original_assets_byte_verified_in_evidence": 509,
+      "existing_raw_assets_verified": 0,
+      "raw_assets_restored": 0,
+      "error_count": 0,
+      "errors": []
+    }
+  }
+}

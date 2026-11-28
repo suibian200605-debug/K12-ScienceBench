@@ -1,0 +1,43 @@
+{
+  "snapshot_date": "2026-11-28",
+  "status": "in_progress_snapshot",
+  "source_working_snapshot_sha256": "e23d2686401b30de90866c1864ca19807fa5d4a1fce8dfac09a4de77fade25fc",
+  "target_total": 3000,
+  "questions": 2981,
+  "by_subject": {
+    "物理": {
+      "target": 1000,
+      "questions": 992,
+      "with_source_answer": 641,
+      "missing_answer": 351,
+      "ai_full_review_passed": 31
+    },
+    "化学": {
+      "target": 1000,
+      "questions": 1000,
+      "with_source_answer": 716,
+      "missing_answer": 284,
+      "ai_full_review_passed": 44
+    },
+    "生物": {
+      "target": 1000,
+      "questions": 989,
+      "with_source_answer": 724,
+      "missing_answer": 265,
+      "ai_full_review_passed": 33
+    }
+  },
+  "with_source_answer": 2081,
+  "missing_answer": 900,
+  "ai_full_review_passed": 108,
+  "teacher_reviewed": 0,
+  "needs_review": 2873,
+  "distinct_source_pages": 181,
+  "distinct_attachment_urls": 366,
+  "distinct_primary_source_files": 366,
+  "evidence_files": 2442,
+  "evidence_bytes": 2818183680,
+  "unresolved_auxiliary_references": 0,
+  "complete": false,
+  "source_license_verified": false
+}
