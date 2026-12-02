@@ -1,83 +1,80 @@
-# K12-ScienceBench v2 发布包（格式与另两组对齐）
+# data-v2：可解析的题目数据（2026-12-02）
 
-本包把仓库里 2026-11-28 的自定义字段快照，重做成与下列两组**完全同构**的十字段模板数据集：
-
-- `Educational-LLM-Benchmark-science-data-collection-3000/data/questions.jsonl`
-- `EduMathBench-dataset-v0.4-collection/questions.jsonl`
-
-模板（顶层 10 字段）：
-
-```
-question_type | question | img_url | choices | answers | grade | subject | source | source_url | meta_data
-```
-
-## 收录
-
-| 项 | 数量 |
-| --- | ---: |
-| 工作记录（k12/ 全量） | 3000 |
-| **本包严格合格入库** | **2271** |
-| 物理 / 化学 / 生物 | 740 / 731 / 800 |
-| 单选 / 多选 / 简答 / 填空 | 1743 / 243 / 232 / 53 |
-| 带原题图 | 2235 |
-| AI 内容复核通过（quality.status=ai_checked） | 957 |
-| 待教师复核（needs_review） | 1314 |
-| 退回明细（problems.jsonl） | 729 |
+本目录是对仓库中 2026-11-28 快照的重整理结果：把原先混在 OCR 长文本里的题干、选项、答案拆成独立字段，一行一题，UTF-8，可直接被评测脚本读取。
 
 ## 文件
 
-| 文件 | 说明 |
+| 文件 | 内容 |
 | --- | --- |
-| `questions.jsonl` | 数据集主体，UTF-8，每行一个对象，顶层 10 字段 |
-| `questions.csv` | 同内容的扁平表（UTF-8 BOM，Excel 直接打开）；`choices`/`answers`/`issues` 三列为 JSON 字面量 |
-| `problems.jsonl` | 729 条退回记录：`{id, issues[], record}`，可直接派工给教师逐题补 |
-| `manifest.json` | 计数、退回原因统计、文件 SHA-256 |
-| `SHA256SUMS.txt` | 同 manifest 的校验行 |
-| `scripts/verify_format.py` | 自检：字段、选项、答案、年级、content_hash 全项 |
-| `scripts/build_release.py` | 由 `k12/` 重建本包的转换器（含可复核的推断规则） |
-| `images/` `evidence/` `originals/` | 目录联接（junction）指向 `../k12/`，不复制、不占额外磁盘 |
+| `questions.jsonl` | 合格题 2271 条，一行一个 JSON 对象 |
+| `questions.csv` | 同内容的表格版（UTF-8 BOM，Excel 直接打开） |
+| `problems.jsonl` | 未通过校验的 729 条，附问题码，供逐题补齐 |
+| `manifest.json` | 计数、问题码分布、文件 SHA-256 |
+| `SHA256SUMS.txt` | 同上校验行 |
+| `images-index.csv` | 被引用的 2837 张图的路径、sha256、字节数、引用次数 |
 
-`img_url` 形如 `images/<sha256>.png`，`meta_data.extensions.answer_provenance.evidence` 指向 `evidence/answers/<sha256>.png`，与 `k12/` 内文件逐字节一致。
+## 字段
 
-## 与模板的对齐细节
+11 个字段，全部扁平，无嵌套对象：
 
-- `meta_data` 九个模板子块齐备：`source / exam / position / content / answer / assets / quality / provenance / extensions`。
-- `grade` 全为整数（3000 组同款）。高考真题按「高考=高三年级」迁移为 12，依据记在 `extensions.grade_basis`；无法判定年级的 23 条不放入严格集。
-- `extensions.content_hash` 与 3000 组同算法：`sha256(json.dumps([question, choices, [图像 sha256…]], ensure_ascii=False, sort_keys=True, separators=(", ", ": ")))`，`verify_format.py` 会重算校验。
-- `quality.status` 取 `ai_checked` / `needs_review`；`quality.issues` 与 `extensions.risk_flags` 记录该条的机器可读问题码。
-- 选择题 `choices` 强制 A–D 齐全、`answers ⊆ choices`；非选择题 `choices` 为 `{}`。
-- 题干内嵌 `![原题图](images/…)` 的写法与 3000 组一致（该组 534 条同样这么写）。
+| 字段 | 类型 | 说明 |
+| --- | --- | --- |
+| `id` | string | 题目唯一标识，如 `EOL-AUTO-001c371a621e-01` |
+| `subject` | string | 物理 / 化学 / 生物 |
+| `grade` | int | 年级，10 或 12 |
+| `type` | string | `single` 单选、`multiple` 多选、`short` 简答、`blank` 填空 |
+| `question` | string | 题干纯文本（保留 OCR 原文与换行，不含选项、不含图片标记） |
+| `options` | object \| null | 选择题为 `{"A":..,"B":..,"C":..,"D":..}`，其余为 `null` |
+| `answer` | array | 选择题为选项字母，如 `["D"]`、`["BD"]`；填空/简答为文本，如 `["（1）60 m；（2）U=1000√2 V"]` |
+| `images` | array | 图片相对路径，如 `["images/91bc3b….png"]`，无图为 `[]` |
+| `answer_source` | string | 答案出处状态，如「已核对参考答案与原题对应关系」 |
+| `source` | string | 试卷名与题号，如 `2023年高考山东物理试题及答案 —中国教育在线 ｜ 第1题` |
+| `source_url` | string \| null | 来源网页 |
 
-## 问题码
+单行示例：
 
-| 码 | 含义 | 本包计数 |
-| --- | --- | ---: |
-| `answer_missing` | 无结构化答案 | 584 |
-| `choices_incomplete` | 选择题缺选项（OCR 未出选项，需读原图） | 105 |
-| `type_undetermined` | 题型无法判定 | 104 |
-| `grade_unconfirmed` | 年级未确认 | 99 |
-| `content_hold` | 内容待定（不进评测） | 40 |
-| `duplicate_option_block_removed` | 已删除题干中重复的选项行 | 见 quality.issues |
-| `choices_split_from_stem` | 选项由题干切分得到（入库但标记） | 23 |
-| `stem_contains_subquestion_options` | 简答/填空内含小题式 A–D 选项，题型待复判 | 50 |
-| `stem_option_lines_unmatched` | 题干选项文本与 choices 不一致（OCR 变体） | 19 |
-
-## 复核
-
-```bash
-python scripts/verify_format.py        # 全项自检，退出码 0 表示合格
-python scripts/build_release.py        # 从 ../audit/*.json 重建（可选）
+```json
+{"id":"EOL-AUTO-001c371a621e-01","subject":"物理","grade":12,"type":"single","question":"1．“梦天号”实验舱携带世界首套可相互比对的冷原子钟组发射升空……该原子钟产生的钟激光的频率为（ ）","options":{"A":"…","B":"…","C":"…","D":"…"},"answer":["D"],"images":["images/91bc3b….png"],"answer_source":"已核对参考答案与原题对应关系","source":"2023年高考山东物理试题及答案 —中国教育在线 ｜ 第1题","source_url":"https://gaokao.eol.cn/shiti/wl/202306/t20230625_2446840.shtml"}
 ```
 
----
+把选择题与答案拆开、题图单列，是选择题类数据集的常见结构（如 MMLU 的 `question / choices / answer`、C-Eval 的 `question / A..D / answer`，评测框架接入多选数据也用这套最小字段：[EvalScope 自定义数据集文档](https://evalscope.readthedocs.io/en/v1.11.0/advanced_guides/custom_dataset/llm.html)、[HELM mmlu_scenario](https://github.com/stanford-crfm/helm/blob/main/src/helm/benchmark/scenarios/mmlu_scenario.py)）。本目录没有沿用任何外部数据集的字节格式，字段按上面的最小集自定。
 
-## 本仓库中的位置与图片包
+## 覆盖
 
-本目录只放元数据（JSON/CSV/明细/索引），**不含图片字节**：
+| 学科 | 条数 | 类型 | 条数 |
+| --- | ---: | --- | ---: |
+| 物理 | 740 | 单选 | 1743 |
+| 化学 | 731 | 多选 | 243 |
+| 生物 | 800 | 简答 | 232 |
+| | | 填空 | 53 |
 
-- `img_url` 形如 `images/<sha256>.png`，`meta_data.extensions.answer_provenance.evidence` 形如 `evidence/answers/<sha256>.png`。
-- 图片与答案证据分卷压缩后作为 Release 附件发布，解压到本目录同级即可使路径生效（`images/`、`evidence/`）。
-- `images-index.csv` 列出被引用的全部 2,837 张图、字节数与引用次数，用于核对图片包是否完整：按 `sha256` 与 `bytes` 逐一比对即可。
-- 原始卷面（PDF/DOCX/网页字节，约 2.3 GB）不在 git 内，随原始数据包单独分发。
+2235 条带题图；年级分布：12 年级 2246 条、10 年级 25 条。
 
-在校验图片包完整性之前，直接跑自检会输出 `提示: {"image_pack_absent": N}`，这是预期行为，不影响其它检查项。
+## 未通过的 729 条
+
+`problems.jsonl` 每条含 `id / subject / type / issues / question 片段`，问题码：
+
+| 码 | 条数 | 缺什么 |
+| --- | ---: | --- |
+| `answer_missing` | 584 | 没有结构化答案，需回原卷答案页 |
+| `options_missing` | 105 | 选择题选项 OCR 缺失，需读原图 |
+| `type_unknown` | 104 | 题型未标注 |
+| `grade_unknown` | 99 | 年级未标注 |
+| `content_hold` | 40 | 内容待定 |
+
+## 图片与答案证据
+
+`images/` 与 `evidence/` 不在 git 内（约 590 MB），随 Release 附件分发：
+
+- `K12-ScienceBench-images-0{1,2,3}-of-03.zip` → 解压得到 `images/`，放在 `questions.jsonl` 同级即可让 `images` 字段生效
+- `K12-ScienceBench-evidence-answers.zip` → 解压得到 `evidence/answers/`，为答案截图证据
+
+核对图片包是否完整：用 `images-index.csv` 的 `sha256` 与 `bytes` 逐条比对。
+
+## 自检
+
+```bash
+python scripts/verify_data_v2.py
+```
+
+检查字段顺序与类型、选项 A–D 齐全、答案落在选项内、单选仅一个答案、`grade` 为整数；`images/` 缺失时只提示、不判失败。

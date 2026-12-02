@@ -4,23 +4,6 @@
 
 当前提交为 **2026-11-28 阶段快照，共2981道候选题**：物理992、化学1000、生物989。2081道已有来源答案，900道缺少已确认的结构化答案。108道通过完整AI内容审核，教师审核0道。3000道完整审核目标仍未完成。
 
-## 格式对齐版数据（2026-12-02 补充，data-v2/）
-
-`data-v2/` 是把上述 2026-11-28 快照按课程十字段模板（与 `Educational-LLM-Benchmark-science-data-collection-3000`、`EduMathBench-dataset-v0.4-collection` 同构）重做后的可解析数据：
-
-| 项 | 数量 |
-| --- | ---: |
-| 工作记录（含未完成） | 3000 |
-| **格式合格入库** | **2271**（物理740 / 化学731 / 生物800） |
-| 退回明细 `problems.jsonl` | 729（缺答案584 / 缺选项105 / 题型未定104 / 年级未定99 / 内容待定40） |
-
-- 数据：[data-v2/questions.jsonl](data-v2/questions.jsonl)、[questions.csv](data-v2/questions.csv)、[problems.jsonl](data-v2/problems.jsonl)、[manifest.json](data-v2/manifest.json)、[README](data-v2/README.md)
-- 体检报告：[docs/format-audit-20261202.md](docs/format-audit-20261202.md)（旧快照为何被判非法格式、逐项差异、退回原因）
-- 自检与转换：`python scripts/verify_format.py`（退出码 0 即合格）、`python scripts/build_release.py`
-- 图片与答案证据不在 git 内（约 590 MB），见 `data-v2/README.md` 的图片包说明与 `data-v2/images-index.csv` 的完整性核对表。
-
-2026-11-28 快照仍按下述方式下载，保留作过程记录：
-
 ## 下载
 
 - [处理后的题目及代码包](K12-ScienceBench-submission-20261128.zip)：Excel、CSV、JSON/JSONL、分科数据、来源许可登记、审核记录、爬虫及评测代码、校验和导出程序。

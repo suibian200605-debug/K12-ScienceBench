@@ -1,61 +1,46 @@
 {
   "dataset": "K12-ScienceBench",
-  "schema": "k12_science.evaluation.v1 (十字段模板 + meta_data)",
-  "reference_schemas": [
-    "Educational-LLM-Benchmark-science-data-collection-3000/data/questions.jsonl",
-    "EduMathBench-dataset-v0.4-collection/questions.jsonl"
-  ],
-  "counts": {
-    "released": 2271,
-    "rejected": 729,
-    "input_working_records": 3000,
-    "by_subject": {
-      "物理": 740,
-      "化学": 731,
-      "生物": 800
-    },
-    "by_type": {
-      "single_choice": 1743,
-      "multiple_choice": 243,
-      "short_answer": 232,
-      "fill_blank": 53
-    },
-    "ai_checked": 957,
-    "needs_review": 1314,
-    "grade_null": 0,
-    "with_image": 2235
+  "version": "2026-12-02",
+  "records": 2271,
+  "rejected": 729,
+  "by_subject": {
+    "物理": 740,
+    "化学": 731,
+    "生物": 800
   },
+  "by_grade": {
+    "12": 2246,
+    "10": 25
+  },
+  "by_type": {
+    "single": 1743,
+    "multiple": 243,
+    "short": 232,
+    "blank": 53
+  },
+  "with_images": 2235,
   "reject_reasons": {
-    "rejected:answer_missing": 446,
-    "rejected:answer_missing,content_hold": 15,
-    "rejected:answer_missing,content_hold,type_undetermined": 3,
-    "rejected:answer_missing,grade_unconfirmed": 21,
-    "rejected:answer_missing,grade_unconfirmed,type_undetermined": 55,
-    "rejected:answer_missing,type_undetermined": 44,
-    "rejected:choices_incomplete": 99,
-    "rejected:choices_incomplete,content_hold": 6,
-    "rejected:content_hold": 15,
-    "rejected:content_hold,type_undetermined": 1,
-    "rejected:grade_unconfirmed": 23,
-    "rejected:type_undetermined": 1
+    "content_hold": 40,
+    "options_missing": 105,
+    "grade_unknown": 99,
+    "answer_missing": 584,
+    "type_unknown": 104
   },
-  "warn_reasons": {
-    "warn:choices_split_from_stem": 23,
-    "warn:stem_contains_subquestion_options": 50,
-    "warn:stem_option_lines_unmatched": 19
+  "notes": {
+    "options_from_stem": 23
   },
   "files": {
     "questions.jsonl": {
-      "sha256": "ebe13d8d822af72eb5bd640d76609be779c5f91874dca681e1ebc84caf791d71",
-      "bytes": 12906446
+      "sha256": "ccd74fd72fec1035b1b6e945518fca41b10f2ec022b46ff4043f513dbe6b9cdc",
+      "bytes": 2545169
     },
     "problems.jsonl": {
-      "sha256": "b77f974de5f6b608dc028cd36807b9e2d693ced5780f0cf8d54cf1b28e4cdf1a",
-      "bytes": 4450991
+      "sha256": "96ca82e294edac7428fddfdacdb6a52e19fc7cf514b9b705bd11584e0d186337",
+      "bytes": 289042
     },
     "questions.csv": {
-      "sha256": "71700fd4e9ce27b90ee9c38b296dd31b17cad35c2125b511290ff7ab0cca1204",
-      "bytes": 2559120
+      "sha256": "0a70cc311a78fa03abfbec551ded6a15b027235bdb05ae75a669b5edbf967c7b",
+      "bytes": 2223016
     }
   }
 }
