@@ -2,16 +2,27 @@
 
 中国大陆高中物理、化学、生物真实试题的爬虫采集与大模型评测课程项目。
 
-当前提交为 **2026-11-28 阶段快照，共2981道候选题**：物理992、化学1000、生物989。2081道已有来源答案，900道缺少已确认的结构化答案。108道通过完整AI内容审核，教师审核0道。3000道完整审核目标仍未完成。
+当前课程复核版为 **v18.1**。3,000 道采集记录可查，物理、化学、生物各 1,000 道。2,287 道通过课程模板格式校验，其中 979 道同时通过 AI 内容审核。713 道仍需补齐必填信息，教师已验收 0 道。
 
-## 下载
+## 课程复核版下载
+
+- [v18.1 发布页](https://github.com/suibian200605-debug/K12-ScienceBench/releases/tag/v0.1.1-teacher-review-v18) · [处理后的题库主包](https://github.com/suibian200605-debug/K12-ScienceBench/releases/download/v0.1.1-teacher-review-v18/K12-ScienceBench-teacher-review-v18.1.zip) · [SHA-256 校验文件](https://github.com/suibian200605-debug/K12-ScienceBench/releases/download/v0.1.1-teacher-review-v18/SHA256SUMS.txt)
+- 原始文件分卷 [1](https://github.com/suibian200605-debug/K12-ScienceBench/releases/download/v0.1.0-teacher-review-v18/K12-ScienceBench-originals-01-of-03.zip)、[2](https://github.com/suibian200605-debug/K12-ScienceBench/releases/download/v0.1.0-teacher-review-v18/K12-ScienceBench-originals-02-of-03.zip)、[3](https://github.com/suibian200605-debug/K12-ScienceBench/releases/download/v0.1.0-teacher-review-v18/K12-ScienceBench-originals-03-of-03.zip)
+
+将主包和三个原件分卷解压到同一个目录，双击 `open.html` 离线复查。`questions.json` 是分行缩进的题库数据，`questions.jsonl` 用于按行导入。两份数据均使用老师模板的 10 个字段。主包附老师原版填写规范。
+
+v18.1 对照原题图校对了 3 道题，并清理另外 125 个选项末尾的独立页码。其他题的公式仍需逐题核对。
+
+## 2026-11-28 历史快照
+
+此版本为 **2026-11-28 阶段快照，共2981道候选题**：物理992、化学1000、生物989。2081道已有来源答案，900道缺少已确认的结构化答案。108道通过完整AI内容审核，教师审核0道。3000道完整审核目标仍未完成。
 
 - [处理后的题目及代码包](K12-ScienceBench-submission-20261128.zip)：Excel、CSV、JSON/JSONL、分科数据、来源许可登记、审核记录、爬虫及评测代码、校验和导出程序。
 - [未经处理的原始网页及采集记录](K12-ScienceBench-raw-metadata-20261128.zip)：496份原始HTML、59份原始采集清单、原始附件索引和本地恢复/校验脚本。
 - [原始数据说明及清单](raw/README.md)。
 - [完整原始附件及图片分包](https://github.com/suibian200605-debug/K12-ScienceBench/releases/tag/v0.1.0-snapshot-20261128)：下载全部4个 `K12-ScienceBench-evidence-*.zip`，与上面两个包解压至同一目录。证据分包为独立ZIP，无须拼接。
 
-## 原始数据与处理结果
+## 历史快照的原始数据与处理结果
 
 原始下载文件共509个，按SHA-256去重：151份PDF、8份Word、350张原图。原始网页共496份，每份保留采集时的HTML字节、来源URL、采集时间和指纹。原始附件与现有证据文件共用字节存储，索引中的 `storage_path` 指向分包解压后的 `evidence/` 文件，`restore_target` 是 `raw/assets/` 下的原件副本路径。
 
@@ -26,7 +37,7 @@ python scripts/verify_submission.py
 
 `restore_raw.py` 只从本地已解压的证据复制原字节并检查指纹，不联网、不调用模型、不生成题目。8个由Word转换的PDF、PDF页面渲染图、裁题图、OCR文字和模型回答均不计入原始下载文件。
 
-原始网页/附件数量与试题数量分别统计。同一试卷含多道题，原网页也可能包含导航或邻题。上述原始文件用于追溯当前2981条候选记录，清单保留各题ID与原件的对应关系。
+原始网页/附件数量与试题数量分别统计。同一试卷含多道题，原网页也可能包含导航或邻题。上述原始文件用于追溯该快照的2981条候选记录，清单保留各题ID与原件的对应关系。
 
 ## 数据质量和来源
 
