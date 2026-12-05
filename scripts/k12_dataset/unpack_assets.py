@@ -58,7 +58,11 @@ def main():
                 bad += 1
         print("题图校验：%d 张，失败 %d" % (sum(1 for _ in open(man, encoding="utf-8")), bad))
 
-    rows = [json.loads(l) for l in open(os.path.join(dst, "questions.jsonl"), encoding="utf-8")]
+    rows_path = os.path.join(dst, "questions.jsonl")
+    if not os.path.exists(rows_path):
+        print("（当前目录没有 dataset/questions.jsonl，跳过抽样检查；把仓库 dataset/ 一并放过来即可）")
+        return 0 if bad == 0 else 2
+    rows = [json.loads(l) for l in open(rows_path, encoding="utf-8")]
     random.seed(0)
     for r in random.sample(rows, 5):
         md = r["meta_data"]
