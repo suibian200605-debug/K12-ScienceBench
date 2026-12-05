@@ -9,15 +9,21 @@
                        "化学":  999
                    },
     "without_figure":  1439,
-    "template_valid":  2385,
+    "template_valid":  2400,
     "target_total":  3000,
     "status":  "dataset_snapshot_3000",
     "questions":  3000,
-    "notes":  "第02组全量 3000 条导出；配图自动裁切经纯净度复核，合格 633 / 夹带少量文字 641 / 退回 695",
-    "template_issue":  615,
+    "notes":  "选择题选项从题干内联文本结构化修复 15 条；剩余 600 条需人工补答案/判断题型",
+    "template_issue":  600,
     "figure_source":  {
                           "auto_cropped_from_screenshot":  1274,
                           "original_independent":  287,
                           "auto_crop_reverted":  695
-                      }
+                      },
+    "remaining_issues":  {
+                             "type_missing":  4,
+                             "answer_not_in_choices":  83,
+                             "type_and_answers_missing":  99,
+                             "answers_empty":  414
+                         }
 }
