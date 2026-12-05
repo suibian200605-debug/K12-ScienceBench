@@ -13,6 +13,9 @@
 - 数据目录：[`dataset/`](dataset/) —— `questions.jsonl` / `questions.json` / `splits/` / `images/figures/`
 - 主包：[`K12-ScienceBench-dataset-20261205.zip`](K12-ScienceBench-dataset-20261205.zip)（数据 + 脚本 + 复核文档，不含图片）
 - 图片：`dataset/images/figures/`（1,582 张，与字段路径一一对应）；逐张 SHA-256 见 [`dataset/SHA256SUMS-figures.txt`](dataset/SHA256SUMS-figures.txt)
+- 整题截图与选项图（3,913 份）：发布页 [v0.1.2](https://github.com/suibian200605-debug/K12-ScienceBench/releases/tag/v0.1.2-dataset-20261205) 的 `K12-ScienceBench-screenshots-20261205-0N-of-07.zip` 共 7 卷
+- 答案证据（971 份）：同发布页的 `K12-ScienceBench-evidence-20261205-0N-of-03.zip` 共 3 卷
+- 全部素材解压到本目录后，`meta_data.question_crop_evidence`、`meta_data.answer_evidence` 里的相对路径即可直接打开
 - 统计：`metadata/statistics-20261205.json`；导出校验：`dataset/export_report.json`
 
 | 指标 | 数量 |
