@@ -8,8 +8,8 @@
   },
   "with_figures": 1561,
   "text_only": 1439,
-  "template_valid": 2400,
-  "template_issue_records": 600,
+  "template_valid": 2403,
+  "template_issue_records": 597,
   "template_issue_samples": [
     {
       "id": "EOL-AUTO-6fc403f10385-05",
@@ -104,7 +104,7 @@
   ],
   "template_issue_counter": {
     "答案不在 choices": 93,
-    "answers 非非空字符串数组": 513,
+    "answers 非非空字符串数组": 509,
     "question_type 非法": 103
   },
   "duplicate_ids": [],

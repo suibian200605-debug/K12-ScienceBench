@@ -257789,7 +257789,9 @@
     "question": "11.在测量某非线性元件的伏安特性时，为研究电表内阻对测量结果的影响，某同学设计了如图（a）所示\n的电路。选择多用电表的直流电压挡测量电压。实验步骤如下：\n多用电表\n元件\n电流表\n电源\n图(a)\n图(b)\n①滑动变阻器滑片置于适当位置，闭合开关；\n②表笔分别连a、b接点，调节滑片位置，记录电流表示数I和a、b间电压Uab；\n③表笔分别连α、c接点，调节滑片位置，使电流表示数仍为I，记录a、c间电压Uac：\n④表笔分别连b、c接点，调节滑片位置，使电流表示数仍为I，记录b、c间电压Ubc，计算Uac-Ubc；\n③改变电流，重复步骤②③④，断开开关。\n作出I-Uab、I-Uac及I-(Uac-Ubc）曲线如图（b）所示。\n回答下列问题：\n（1）将多用电表的红、黑表笔插入正确的插孔，测量a、b间的电压时，红表笔应连\n接点（填“a”\n或“b”);\n（2）若多用电表选择开关旋转到直流电压挡“0.5V”位置，电表示数如图（c）所示，此时电表读数为\nV（结果保留三位小数）；\n20\n30\n15\n10\n5040\n100\n150\n50\n20\n30\n10\n200\n4\n6\n40\n1.5\n2\nA-V-Q\n图 (c)\n（3）图（b）中乙是\n（填“I-Uab”或“I-Uac”）曲线;\n（填“甲”或“乙”）曲线与I-(Uac-Ub）曲线\n（4）实验结果表明，当此元件阻值较小时，\n更接近。",
     "img_url": "images/figures/b63cd5f545590a728ee39c1fb14995137200f81b6423063e71c8826c77137c2a.png",
     "choices": {},
-    "answers": [],
+    "answers": [
+      "（1）a；（2）0.377（也可写 0.376 或 0.378）；（3）I−U_ac；（4）甲。"
+    ],
     "grade": null,
     "subject": "物理",
     "source": "内蒙古2025年高考物理试题及答案解析 —中国教育在线，原题第11题",
@@ -257876,7 +257878,7 @@
           "source_url": "https://gaokao.eol.cn/shiti/wl/202506/t20250612_2674314_8.shtml"
         }
       ],
-      "source_answer_status": "有原答案证据，待核对与转录",
+      "source_answer_status": "已按答案证据图转录（待教师复核）",
       "ai_full_review_passed": false,
       "teacher_reviewed": false,
       "review_date": null,
@@ -257886,9 +257888,6 @@
       "content_hold": false,
       "question_type_basis": "inferred_from_existing_question_text_pending_source_type_review",
       "text_transcription_reviewed": false,
-      "schema_errors": [
-        "answers_not_nonempty_string_array"
-      ],
       "question_crop_evidence": [
         "images/98248dcf1152596cb950252f4af4940b24a1a9ed3898c18c707e165476d6e87e.png",
         "images/3036a20b122483d72d70489696fba7406fd3a1e40795d06ae1ad92eba32767d8.png"
@@ -257929,6 +257928,12 @@
           "images/98248dcf1152596cb950252f4af4940b24a1a9ed3898c18c707e165476d6e87e.png",
           "images/3036a20b122483d72d70489696fba7406fd3a1e40795d06ae1ad92eba32767d8.png"
         ]
+      },
+      "answer_transcription": {
+        "date": "2026-12-05",
+        "source_image": "evidence/answers/028fad147e76d1cf9c9b1b60e7c8382e294bcd8b246cf5ece7fbddaedccbdbb7.jpg",
+        "method": "读取答案证据图人工/AI 转录，按小问顺序合并为整题答案",
+        "needs_human_check": true
       }
     }
   },
@@ -257937,7 +257942,9 @@
     "question": "14.如图（a），固定在光滑绝缘水平面上的单匝正方形导体框abcd，置于始终竖直向下的匀强磁场中，ad\n边与磁场边界平行，ab边中点位于磁场边界。导体框的质量m=1kg，电阻R=0.5Ω、边长L=lm。磁\n感应强度B随时间t连续变化，O～1s内B-t图像如图（b）所示。导体框中的感应电流I与时间t关系图\n像如图（c）所示，其中0～1s内的图像未画出，规定顺时针方向为电流正方向。\n↑B/T\nI/A\n0.3\nX\n×\n×\n0.2\n×\nX\n×\n0\n1.0\n2:0t/s\n×\n×\n0.1\nxx\n0\n1.0\n2.0t/s\n-0.2\n图(a)\n图(b)\n图(c)\n（1）求t=0.5s时ad边受到的安培力大小F；\n(2）画出图(b)中1～2s内B-t图像（无需写出计算过程）；\n（3）从t=2s开始，磁场不再随时间变化。之后导体框解除固定，给导体框一个向右的初速度v。=0.lm/s，\n求ad边离开磁场时的速度大小v。",
     "img_url": "images/figures/ecacaea53a21be0a9337405223d48daec11936ba2aba4a6a07abfa1ff1d3b3f0.png",
     "choices": {},
-    "answers": [],
+    "answers": [
+      "（1）0.015 N；（2）1～2 s 内 B 随时间线性增大，t=1 s 时 B=0.1 T，t=2 s 时 B=0.3 T（B-t 图像略，见答案证据）；（3）0.01 m/s。"
+    ],
     "grade": null,
     "subject": "物理",
     "source": "内蒙古2025年高考物理试题及答案解析 —中国教育在线，原题第14题",
@@ -258024,7 +258031,7 @@
           "source_url": "https://gaokao.eol.cn/shiti/wl/202506/t20250612_2674314_11.shtml"
         }
       ],
-      "source_answer_status": "有原答案证据，待核对与转录",
+      "source_answer_status": "已按答案证据图转录（待教师复核）",
       "ai_full_review_passed": false,
       "teacher_reviewed": false,
       "review_date": null,
@@ -258034,9 +258041,6 @@
       "content_hold": false,
       "question_type_basis": "inferred_from_existing_question_text_pending_source_type_review",
       "text_transcription_reviewed": false,
-      "schema_errors": [
-        "answers_not_nonempty_string_array"
-      ],
       "question_crop_evidence": [
         "images/56e9dc4518fe399ea42c31def0059110d5ef9b05e8bf7dfa6349e0aad72ff9ea.png",
         "images/0640f3b8dd02ecb82721c8c109603ebe40ec318225cd6ee6faf575eb8c129db7.png"
@@ -258078,6 +258082,12 @@
           "images/0640f3b8dd02ecb82721c8c109603ebe40ec318225cd6ee6faf575eb8c129db7.png"
         ],
         "verification": "裁切区域通过置信度规则；原整题截图保留为复核证据"
+      },
+      "answer_transcription": {
+        "date": "2026-12-05",
+        "source_image": "evidence/answers/84aae22919d5559b26222598f4ff725b4edc46d54c5aaf6b69e06f6459c86de6.jpg",
+        "method": "读取答案证据图人工/AI 转录，按小问顺序合并为整题答案",
+        "needs_human_check": true
       }
     }
   },
@@ -258086,7 +258096,9 @@
     "question": "15.如图，在xOy平面第一、四象限内存在垂直平面向里的匀强磁场，磁感应强度大小为B，一带正电的粒\n子从M(0,-y。）点射入磁场，速度方向与y轴正方向夹角θ=30°，从N(O,y。）点射出磁场。已知粒子的\n电荷量为q(q>0)，质量为m，忽略粒子重力及磁场边缘效应。\n×\n×\nN\n×\nX\nX\nM\n（1）求粒子射入磁场的速度大小v和在磁场中运动的时间t。\nB²y3\n（2）若在xOy平面内某点固定一负点电荷，电荷量为48q，粒子质量取m=\n（k为静电力常量），粒\nk\n子仍沿（1）中的轨迹从M点运动到N点，求射入磁场的速度大小v2。\n（3）在（2）问条件下，粒子从N点射出磁场开始，经时间t速度方向首次与N点速度方向相反，求t（电\nkC\n荷量为Ω的点电荷产生的电场中，取无限远处的电势为0时，与该点电荷距离为r处的电势=\n2qByo\nπm",
     "img_url": "images/figures/31df901aae1f27586dc9f12e2029cae4aadf076c44a9b047e1f8944c0fe4257c.png",
     "choices": {},
-    "answers": [],
+    "answers": [
+      "（1）v=2qBy₀/m，t=πm/(3qB)；（2）v₂=6kq/(By₀²)；（3）2√3πBy₀³/(3kq)。"
+    ],
     "grade": null,
     "subject": "物理",
     "source": "内蒙古2025年高考物理试题及答案解析 —中国教育在线，原题第15题",
@@ -258173,7 +258185,7 @@
           "source_url": "https://gaokao.eol.cn/shiti/wl/202506/t20250612_2674314_13.shtml"
         }
       ],
-      "source_answer_status": "有原答案证据，待核对与转录",
+      "source_answer_status": "已按答案证据图转录（待教师复核）",
       "ai_full_review_passed": false,
       "teacher_reviewed": false,
       "review_date": null,
@@ -258183,9 +258195,6 @@
       "content_hold": false,
       "question_type_basis": "inferred_from_existing_question_text_pending_source_type_review",
       "text_transcription_reviewed": false,
-      "schema_errors": [
-        "answers_not_nonempty_string_array"
-      ],
       "question_crop_evidence": [
         "images/4610bb6516173e746921bb9699d15552798d0eae3775f3f228c5c533e6c934d9.png",
         "images/7bbfe74fa93cef00b7635fe2ce7a5d1445af33166f274972f50fd4973ae953e2.png"
@@ -258227,6 +258236,12 @@
           "images/7bbfe74fa93cef00b7635fe2ce7a5d1445af33166f274972f50fd4973ae953e2.png"
         ],
         "verification": "裁切区域通过置信度规则；原整题截图保留为复核证据"
+      },
+      "answer_transcription": {
+        "date": "2026-12-05",
+        "source_image": "evidence/answers/21b41baf1c8b75278740a3ff8bd93a809cd15b8f9e4e0f2ed8c8e69429c77134.jpg",
+        "method": "读取答案证据图人工/AI 转录，按小问顺序合并为整题答案",
+        "needs_human_check": true
       }
     }
   },
@@ -264006,7 +264021,9 @@
       "C": "飞船贴着该行星表面做圆周运动的周期T",
       "D": "飞船贴着该行星表面做圆周运动的加速度a\n根据宇航员的测量，该行星的密度的表达式为：= __________（用上面你选中的选项中的物理量符号来\n表示）\n第6页/共14页\nb．宇航员继a 问中测出了行星的密度之后，他怀疑该行星的自转不能忽略，因此他想探究一下该行星表面\nG\nmin\n）。他思考了之后认为自己在不用登陆星球的条件下，只需要在a\n的最小重力与万有引力的比值（即\nF万\nG\n问测量的基础上再测量一个物理量就能估算出\nmin\n的比值了。如果你是这位宇航员，你如何设计测量方案，\nF万\nG\nmin\n请直接写出\n的比值最简估算公式，指出需要再测量哪个物理量并简单说说如何测量该物理量？\nF万\n计算题（6 道题，共49 分）"
     },
-    "answers": [],
+    "answers": [
+      "（1）4 m/s²；4000 m/s（即 4 km/s）。（2）a．C；b．G_min/F_引=(T′²−T²)/T′²，其中 T′ 为该星球自转周期。"
+    ],
     "grade": 12,
     "subject": "物理",
     "source": "2026-2027学年北京清华附中高三10月月考物理试题及答案_北京高考在线，原题第12题",
@@ -264071,7 +264088,7 @@
           "source_url": null
         }
       ],
-      "source_answer_status": "原参考答案有疑点，待复核",
+      "source_answer_status": "已按答案证据图转录（待教师复核）",
       "ai_full_review_passed": false,
       "teacher_reviewed": false,
       "review_date": "2026-12-02",
@@ -264081,17 +264098,19 @@
       "content_hold": true,
       "question_type_basis": "choice_markers_found_single_vs_multiple_unknown",
       "text_transcription_reviewed": false,
-      "schema_errors": [
-        "question_type_not_allowed",
-        "answers_not_nonempty_string_array"
-      ],
       "question_crop_evidence": [
         "images/8ff705bc5683b89c1578dc8e1aeaf4a0fbaa3bdb7b76c29ae147bfc7e54d95c8.png",
         "images/e2c74792019171d6fefdd2779df383f7192f697c61b4ea2d15d10d56e7225e5b.png"
       ],
       "figure_field_status": "pending",
       "figure_field_review_basis": "；2026-12-05 由整题截图 images/e2c74792019171d6fefdd2779df383f7192f697c61b4ea2d15d10d56e7225e5b.png 自动裁出（放宽规则，区域 [83, 118, 812, 301]，占页 42.1%）；2026-12-05 纯净度复核未过（文字行占比 20%，占页 42%），退回待核",
-      "figure_source_regions": []
+      "figure_source_regions": [],
+      "answer_transcription": {
+        "date": "2026-12-05",
+        "source_image": "evidence/answers/d7eb063a7def5e0d03020dc65f0281f0e900a21cdcf4d22eafb166caa1163238.png",
+        "method": "读取答案证据图人工/AI 转录，按小问顺序合并为整题答案",
+        "needs_human_check": true
+      }
     }
   },
   {
