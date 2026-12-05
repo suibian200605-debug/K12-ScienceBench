@@ -1,0 +1,23 @@
+{
+    "with_figure":  1561,
+    "snapshot_date":  "2026-12-05",
+    "duplicate_ids":  0,
+    "duplicate_question_groups":  5,
+    "by_subject":  {
+                       "生物":  987,
+                       "物理":  1014,
+                       "化学":  999
+                   },
+    "without_figure":  1439,
+    "template_valid":  2385,
+    "target_total":  3000,
+    "status":  "dataset_snapshot_3000",
+    "questions":  3000,
+    "notes":  "第02组全量 3000 条导出；配图自动裁切经纯净度复核，合格 633 / 夹带少量文字 641 / 退回 695",
+    "template_issue":  615,
+    "figure_source":  {
+                          "auto_cropped_from_screenshot":  1274,
+                          "original_independent":  287,
+                          "auto_crop_reverted":  695
+                      }
+}

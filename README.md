@@ -4,6 +4,29 @@
 
 当前课程复核版为 **v18.1**。3,000 道采集记录可查，物理、化学、生物各 1,000 道。2,287 道通过课程模板格式校验，其中 979 道同时通过 AI 内容审核。713 道仍需补齐必填信息，教师已验收 0 道。
 
+## 2026-12-05 全量 3000 条数据集（含题图字段修订）
+
+本版把第02组 **全部 3,000 条候选**（已核对 575 + 字段待核对 1,810 + 必填待补 615）导出为可直接用于评测的数据集，
+并按老师模板保留 10 个字段。同时把「原题图」字段（`img_url`）全部过了一遍：能把整题截图裁成配图的自动裁切入库，
+纯文字题保持 `null`，裁不干净的（会把题干文字一起裁进去）一律退回。
+
+- 数据目录：[`dataset/`](dataset/) —— `questions.jsonl` / `questions.json` / `splits/` / `images/figures/`
+- 主包：[`K12-ScienceBench-dataset-20261205.zip`](K12-ScienceBench-dataset-20261205.zip)（数据 + 脚本 + 复核文档，不含图片）
+- 图片：`dataset/images/figures/`（1,582 张，与字段路径一一对应）；逐张 SHA-256 见 [`dataset/SHA256SUMS-figures.txt`](dataset/SHA256SUMS-figures.txt)
+- 统计：`metadata/statistics-20261205.json`；导出校验：`dataset/export_report.json`
+
+| 指标 | 数量 |
+| --- | --- |
+| 记录总数 | 3,000（物理 1,014 / 化学 999 / 生物 987） |
+| 有题干配图 / 无配图 | 1,561 / 1,439 |
+| 模板完全合规 | 2,385（其余 615 条的已知问题是「答案不在 choices」，选项未提取全） |
+| 配图来源 | 原卷独立配图 287 + 自动裁切 1,274（其中纯净度合格 633、夹带少量文字 641、退回 695） |
+| 重复编号 / 重复题干组 | 0 / 5（按"不擅自删样本"保留） |
+
+评测建议：先跑 `dataset/splits/template_valid.jsonl`（2,385 条）保证评分不被数据问题污染；
+图像题用 `with_figures.jsonl`，纯文字题用 `text_only.jsonl`。
+`meta_data.question_crop_evidence` 是整题截图，仅作复核证据，不是题干配图。
+
 ## 课程复核版下载
 
 - [v18.1 发布页](https://github.com/suibian200605-debug/K12-ScienceBench/releases/tag/v0.1.1-teacher-review-v18) · [处理后的题库主包](https://github.com/suibian200605-debug/K12-ScienceBench/releases/download/v0.1.1-teacher-review-v18/K12-ScienceBench-teacher-review-v18.1.zip) · [SHA-256 校验文件](https://github.com/suibian200605-debug/K12-ScienceBench/releases/download/v0.1.1-teacher-review-v18/SHA256SUMS.txt)

@@ -1,0 +1,131 @@
+{
+  "source": "C:\\Users\\27317\\Desktop\\K12-ScienceBench-第2组-v18-展示\\02-处理好的数据",
+  "records": 3000,
+  "by_array": {
+    "rows": 575,
+    "layout_pending": 1810,
+    "blocked": 615
+  },
+  "with_figures": 1561,
+  "text_only": 1439,
+  "template_valid": 2385,
+  "template_issue_records": 615,
+  "template_issue_samples": [
+    {
+      "id": "EOL-AUTO-6fc403f10385-05",
+      "issues": [
+        "答案不在 choices"
+      ]
+    },
+    {
+      "id": "EOL-AUTO-6fc403f10385-06",
+      "issues": [
+        "答案不在 choices"
+      ]
+    },
+    {
+      "id": "EOL-HB-2024-2621915-01",
+      "issues": [
+        "答案不在 choices"
+      ]
+    },
+    {
+      "id": "EOL-HB-2024-2621915-04",
+      "issues": [
+        "答案不在 choices"
+      ]
+    },
+    {
+      "id": "EOL-HB-2024-2621915-05",
+      "issues": [
+        "答案不在 choices"
+      ]
+    },
+    {
+      "id": "EOL-HB-2024-2621915-07",
+      "issues": [
+        "答案不在 choices"
+      ]
+    },
+    {
+      "id": "EOL-HJLM-2025-2674314-04",
+      "issues": [
+        "答案不在 choices"
+      ]
+    },
+    {
+      "id": "EOL-HJLM-2025-2674314-05",
+      "issues": [
+        "答案不在 choices"
+      ]
+    },
+    {
+      "id": "EOL-AUTO-5ba8cb9ea25a-14",
+      "issues": [
+        "answers 非非空字符串数组"
+      ]
+    },
+    {
+      "id": "EOL-AUTO-5ba8cb9ea25a-15",
+      "issues": [
+        "answers 非非空字符串数组"
+      ]
+    },
+    {
+      "id": "EOL-AUTO-5ba8cb9ea25a-16",
+      "issues": [
+        "answers 非非空字符串数组"
+      ]
+    },
+    {
+      "id": "EOL-AUTO-6fc403f10385-12",
+      "issues": [
+        "answers 非非空字符串数组"
+      ]
+    },
+    {
+      "id": "EOL-AUTO-6fc403f10385-15",
+      "issues": [
+        "answers 非非空字符串数组"
+      ]
+    },
+    {
+      "id": "EOL-HB-2024-2621915-11",
+      "issues": [
+        "answers 非非空字符串数组"
+      ]
+    },
+    {
+      "id": "EOL-HB-2024-2621915-12",
+      "issues": [
+        "answers 非非空字符串数组"
+      ]
+    }
+  ],
+  "template_issue_counter": {
+    "答案不在 choices": 108,
+    "answers 非非空字符串数组": 513,
+    "question_type 非法": 103
+  },
+  "duplicate_ids": [],
+  "duplicate_question_groups": 15,
+  "images_linked": 7868,
+  "images_missing": 0,
+  "by_subject": {
+    "物理": 1000,
+    "化学": 1000,
+    "生物": 1000
+  },
+  "by_type": {
+    "single_choice": 1873,
+    "multiple_choice": 256,
+    "short_answer": 609,
+    "fill_blank": 159,
+    "null": 103
+  },
+  "by_grade": {
+    "None": 680,
+    "12": 2295,
+    "10": 25
+  }
+}
