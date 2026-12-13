@@ -1,0 +1,48 @@
+{
+  "model_id": "qwen3.5:9b",
+  "run_id": "k12-r01",
+  "split": "test",
+  "model_sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+  "mmproj_sha256": "f70dc3509053962b0d0d3ee8a7eacebf5d60aa560cad78254ae8698516ae029f",
+  "runner_sha256": "d5484b1938f8bdb330a61693fbcfa8189cb52e253890a1884d04ac0b5c1a0470",
+  "server_sha256": "3b4a96a42fcc48fa9f08bd3607660b509dc4b979ff5f644200a28289cdc7b385",
+  "protocol": {
+    "name": "k12-3000-v1",
+    "temperature": 0,
+    "seed": 42,
+    "enable_thinking": false,
+    "ctx": 8192,
+    "image_max_tokens": 1024,
+    "max_tokens": {
+      "single_choice": 12,
+      "multiple_choice": 12,
+      "untyped": 24,
+      "fill_blank": 256,
+      "short_answer": 384
+    },
+    "inference": "Qwen3.5 Q4_K_M + F16 mmproj, llama.cpp ChatML, independent prompts, no fine-tuning",
+    "retries": "3 attempts only for transport or server errors; no answer retries",
+    "choice_format": "grammar limited to legal option identifiers, ascending order for multiple choices",
+    "fill_format": "complete response in slot order separated with full-width semicolon",
+    "short_format": "ungraded response retained"
+  },
+  "count": 3000,
+  "blind_sha256": "7664b8dec5ae74231143ecbb9e1b5efbe3ba5970c7450815859c8c9da20db997",
+  "unique_images": 1739,
+  "frozen_at": "2026-12-13T04:36:32+00:00",
+  "vision_probe": [
+    {
+      "response": "red",
+      "prompt_tokens": 75,
+      "generated": 2,
+      "finish": "stop"
+    },
+    {
+      "response": "blue",
+      "prompt_tokens": 75,
+      "generated": 2,
+      "finish": "stop"
+    }
+  ],
+  "engine": "version: 1.1.0-dev (build 1, commit 59b716523)\nbuilt with Clang 18.1.8 for Windows AMD64"
+}
