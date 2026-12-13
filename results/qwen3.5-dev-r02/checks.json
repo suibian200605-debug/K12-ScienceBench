@@ -1,0 +1,21 @@
+{
+  "verified": true,
+  "runs": [
+    {
+      "run": "0.8b-r01",
+      "records": 1000,
+      "raw_unique": 1000,
+      "prediction_sha256": "b203a66f8cc4af35072295425324486a96b88079213eee447e744b1ca06cb8ac",
+      "passed": true
+    },
+    {
+      "run": "0.8b-r02",
+      "records": 1000,
+      "raw_unique": 1000,
+      "prediction_sha256": "a774d2819e9e72b3fd7b42ee2fddab9d61f9d8e0acd77e23014ca4c26929fa52",
+      "passed": true
+    }
+  ],
+  "common_n": 995,
+  "complete": false
+}

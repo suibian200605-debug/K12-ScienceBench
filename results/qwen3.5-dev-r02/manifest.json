@@ -1,0 +1,27 @@
+{
+  "split": "dev",
+  "models": [
+    {
+      "model": "0.8b-r01",
+      "records": 1000,
+      "formal": "Predictions_qwen3.5-0.8b_text-dev-r01.json"
+    },
+    {
+      "model": "0.8b-r02",
+      "records": 1000,
+      "formal": "Predictions_qwen3.5-0.8b_text-dev-r02.json"
+    }
+  ],
+  "files": {
+    "README.md": "61463f5f6a8ba84c4ffc5ea32ed92456704a3c439bec1efcdc657c428a65eedf",
+    "comparison.json": "20bb781034074474130de0406126f856cdf4ff93cbff92bca1b37336fb4348b5",
+    "checks.json": "84688fe78e2eaa2f5afbe6cbcb7edb33a667bbf95748164387a9df8d64a5af93",
+    "data-audit.json": "12a53c8e307aec8c89e2183e9d833019ebfc541c559829b192cafcf36b606aa0",
+    "Predictions_qwen3.5-0.8b_text-dev-r01.json": "b203a66f8cc4af35072295425324486a96b88079213eee447e744b1ca06cb8ac",
+    "records/0.8b-r01/0001-0500.jsonl": "c869e9431c1214297c225e2e6491e9c6aa7a1c341b90a4483370571eaa1d72d1",
+    "records/0.8b-r01/0501-1000.jsonl": "348efc3296ee7022fda929670bd69d0054ce41065042a9966e1afe93283e542d",
+    "Predictions_qwen3.5-0.8b_text-dev-r02.json": "a774d2819e9e72b3fd7b42ee2fddab9d61f9d8e0acd77e23014ca4c26929fa52",
+    "records/0.8b-r02/0001-0500.jsonl": "4c09cf33497ef1df03ff6c19b52821532c55de4f2ed7b897a553a83415f4041a",
+    "records/0.8b-r02/0501-1000.jsonl": "bd04339cacb392f62c3b45a226997adad08fa7a1eb7ad1259ad51c805fc57861"
+  }
+}
