@@ -210,7 +210,7 @@
     },
     {
       "model": "9b",
-      "records": 250,
+      "records": 500,
       "formal": null,
       "formal_sha256": null,
       "parts": [
@@ -218,6 +218,11 @@
           "file": "records/9b/0001-0250.jsonl",
           "count": 250,
           "sha256": "d9dde0e0d65c6b02b823ed8f8f7f83bed2bb58458720b70a2cdd7307f1647e63"
+        },
+        {
+          "file": "records/9b/0251-0500.jsonl",
+          "count": 250,
+          "sha256": "df4cb8feb31f40d3096ddb82641660683682eed5915d5b8700adb1bce8cc2872"
         }
       ]
     }
