@@ -32,7 +32,7 @@
 
 ## Qwen3.5 图文评测
 
-[逐题作答与评测结果](results/qwen3.5-k12-r01/README.md) · [外部文字验证集对照](results/qwen3.5-dev-r02/README.md) · [运行说明与评分规则](scripts/evaluation/README.md) · [输入核对](scripts/evaluation/prepare.py) · [图文推理](scripts/evaluation/run.py) · [评分与对比](scripts/evaluation/score.py)
+[逐题作答与评测结果](results/qwen3.5-k12-r01/README.md) · [外部文字验证集对照](results/qwen3.5-dev-r02/README.md) · [图文验证与输入顺序对照](results/qwen3.5-vision-dev/README.md) · [运行说明与评分规则](scripts/evaluation/README.md) · [输入核对](scripts/evaluation/prepare.py) · [图文推理](scripts/evaluation/run.py) · [评分与对比](scripts/evaluation/score.py)
 
 本轮以仓库的 3,000 条记录为全量输入，与第 02 组 v19 浏览页逐 ID 核对。配图、选项及评分键采用仓库修订版，选项图片从 v19 的对应路径读取。四个本地模型均使用 Qwen3.5 原始量化权重与配套视觉投影。外部文字题库仅用于验证。
 
