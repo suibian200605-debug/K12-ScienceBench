@@ -20,12 +20,22 @@
       "model": "2b-r02",
       "records": 1000,
       "formal": "Predictions_qwen3.5-2b_text-dev-r02.json"
+    },
+    {
+      "model": "4b-r01",
+      "records": 1000,
+      "formal": "Predictions_qwen3.5-4b_text-dev-r01.json"
+    },
+    {
+      "model": "4b-r02",
+      "records": 1000,
+      "formal": "Predictions_qwen3.5-4b_text-dev-r02.json"
     }
   ],
   "files": {
-    "README.md": "b6affcd444148e2e850d9dae132f7123239c9927bd2222272adb61e0454e01f6",
-    "comparison.json": "7c241f0e97a35eb03894c0e9f47b99bc68a61a8d95a1ac9ba1cff634055a9ddf",
-    "checks.json": "55c6b7c761e19c456f450da6fd87f023f77e5fff1d1a0e8e6479149a02ec0857",
+    "README.md": "c617072832a40665aa2904ad0ea5a0428d033f4e643fe6f686417b69cc2df913",
+    "comparison.json": "7bb8e7d9579c46dc4fa4d89c07d07c4de8805de83b147672c3ce651053578e23",
+    "checks.json": "1d0e6613553a9508a25970cbe3d86b3a4d43d42924c2181cf52c9a0beb6097af",
     "data-audit.json": "12a53c8e307aec8c89e2183e9d833019ebfc541c559829b192cafcf36b606aa0",
     "Predictions_qwen3.5-0.8b_text-dev-r01.json": "b203a66f8cc4af35072295425324486a96b88079213eee447e744b1ca06cb8ac",
     "records/0.8b-r01/0001-0500.jsonl": "c869e9431c1214297c225e2e6491e9c6aa7a1c341b90a4483370571eaa1d72d1",
@@ -38,6 +48,12 @@
     "records/2b-r01/0501-1000.jsonl": "f38674eea6285208e2a10432033fabd0823c8699a316f7e8a1e2fad4d056ea4c",
     "Predictions_qwen3.5-2b_text-dev-r02.json": "e1d0ce0127a8a4a0d08c35b5c00fcee6dc4a076c09e4d017e570a7188a892b28",
     "records/2b-r02/0001-0500.jsonl": "6c677d2c082c3aed02fcd7b196b6260f384d504c7c8f8d17e070434ee3995e8d",
-    "records/2b-r02/0501-1000.jsonl": "3cb7a3fc8c56446f6a3b3cbcc4b28da3cf9c15fe325e43901c028f094963150c"
+    "records/2b-r02/0501-1000.jsonl": "3cb7a3fc8c56446f6a3b3cbcc4b28da3cf9c15fe325e43901c028f094963150c",
+    "Predictions_qwen3.5-4b_text-dev-r01.json": "7c56a1c282f93ccc3b46650ce15c2dcfbd406a8928de30201c4528b5b18323c4",
+    "records/4b-r01/0001-0500.jsonl": "4287ea6ea6bc6f55b28ce24fc03962a247d381ad18366935cf15984f6ce480f1",
+    "records/4b-r01/0501-1000.jsonl": "078d6323c59cefdd641fe2a1c30b2158f2ea9a75429e1a66d008e60bd761e96a",
+    "Predictions_qwen3.5-4b_text-dev-r02.json": "8c9bee3dc56ffefda347693917f92cc18d85bd447e306c599b3236a3e0eec952",
+    "records/4b-r02/0001-0500.jsonl": "4e8a09af338c6dea1c8aa310a92802644506c5a0714b1aff7811026d04c4c3c0",
+    "records/4b-r02/0501-1000.jsonl": "07988a352d83575bdd3071f1ce06aff2d735a2ac8a8aab397b759c0eb9949952"
   }
 }

@@ -28,6 +28,20 @@
       "raw_unique": 1000,
       "prediction_sha256": "e1d0ce0127a8a4a0d08c35b5c00fcee6dc4a076c09e4d017e570a7188a892b28",
       "passed": true
+    },
+    {
+      "run": "4b-r01",
+      "records": 1000,
+      "raw_unique": 1000,
+      "prediction_sha256": "7c56a1c282f93ccc3b46650ce15c2dcfbd406a8928de30201c4528b5b18323c4",
+      "passed": true
+    },
+    {
+      "run": "4b-r02",
+      "records": 1000,
+      "raw_unique": 1000,
+      "prediction_sha256": "8c9bee3dc56ffefda347693917f92cc18d85bd447e306c599b3236a3e0eec952",
+      "passed": true
     }
   ],
   "common_n": 993,
