@@ -9,7 +9,7 @@
 | 0.8B | 3,000 | 3,000 | [逐题文件](records/0.8b/) | [JSON](Predictions_qwen3.5-0.8b_k12-r01.json) |
 | 2B | 3,000 | 3,000 | [逐题文件](records/2b/) | [JSON](Predictions_qwen3.5-2b_k12-r01.json) |
 | 4B | 3,000 | 3,000 | [逐题文件](records/4b/) | [JSON](Predictions_qwen3.5-4b_k12-r01.json) |
-| 9B | 2,250 | 3,000 | [逐题文件](records/9b/) | 运行或校验中 |
+| 9B | 2,500 | 3,000 | [逐题文件](records/9b/) | 运行或校验中 |
 
 ## 已完成模型的自动评分
 
