@@ -45,3 +45,13 @@ python scripts/evaluation_r02/publish_r02.py --work work --out experiment
 ```
 
 公开文件包含模型最终答复、逐题评分、推理配置和运行统计。未随结果附上输入资料、参考答案表、证据文件或思考正文。
+
+### 生成阿里云 PAI-DSW 上传包
+
+先按上文生成本轮的 27B 盲测包，另从 [llama.cpp b12478 官方发行页](https://github.com/ggml-org/llama.cpp/releases/tag/b12478)取得 Linux x86_64 CUDA 12.8 归档。下列命令会核对运行程序的 SHA-256、盲测题摘要、1,739 个图片文件和本仓库脚本。生成的 K12-27B-DSW.zip 仅用于上传到自己的 DSW 实例，权重在服务器校验下载。
+
+```bash
+python scripts/evaluation_r02/aliyun/assemble.py --blind-zip experiment/Qwen3.5-27B-K12-3000-r02-blind.zip --runtime llama-b12478-bin-ubuntu-cuda-12.8-x64.tar.gz --out experiment
+```
+
+[选择机型、启动和下载结果](aliyun/DSW.md)
