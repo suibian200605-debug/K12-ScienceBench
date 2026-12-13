@@ -32,9 +32,9 @@
 
 ## Qwen3.5 图文评测
 
-[逐题作答与评测结果](results/qwen3.5-k12-r01/README.md) · [外部文字验证集对照](results/qwen3.5-dev-r02/README.md) · [图文验证与输入顺序对照](results/qwen3.5-vision-dev/README.md) · [运行说明与评分规则](scripts/evaluation/README.md) · [输入核对](scripts/evaluation/prepare.py) · [图文推理](scripts/evaluation/run.py) · [评分与对比](scripts/evaluation/score.py)
+[首轮逐题结果](results/qwen3.5-k12-r01/README.md) · [第二轮逐题结果](results/qwen3.5-k12-r02/README.md) · [外部文字验证集对照](results/qwen3.5-dev-r02/README.md) · [图文验证与输入顺序对照](results/qwen3.5-vision-dev/README.md) · [运行说明与评分规则](scripts/evaluation/README.md) · [输入核对](scripts/evaluation/prepare.py) · [图文推理](scripts/evaluation/run.py) · [评分与对比](scripts/evaluation/score.py)
 
-本轮以仓库的 3,000 条记录为全量输入，与第 02 组 v19 浏览页逐 ID 核对。配图、选项及评分键采用仓库修订版，选项图片从 v19 的对应路径读取。四个本地模型均使用 Qwen3.5 原始量化权重与配套视觉投影。外部文字题库仅用于验证。
+两轮均以仓库的 3,000 条记录为全量输入，与第 02 组 v19 浏览页逐 ID 核对。配图、选项及评分键采用仓库修订版，选项图片从 v19 的对应路径读取。四个本地模型均使用 Qwen3.5 原始量化权重与配套视觉投影。外部文字题库仅用于验证。
 
 每份答卷保留 3,000 个 ID。2,121 道单选、多选和填空题有统一自动评分规则，282 道简答单列待评，597 道数据缺口单列待核。报告分别列出全量请求、可评分题覆盖率、三类题型宏平均及共同有效样本成绩。逐题记录包含模型原始输出和评分。评测工作目录中的评分键、题库副本与证据材料不纳入结果文件。
 
