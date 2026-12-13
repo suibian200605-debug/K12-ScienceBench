@@ -30,6 +30,14 @@
 图像题用 `with_figures.jsonl`，纯文字题用 `text_only.jsonl`。
 `meta_data.question_crop_evidence` 是整题截图，仅作复核证据，不是题干配图。
 
+## Qwen3.5 图文评测
+
+[运行说明与评分规则](scripts/evaluation/README.md) · [输入核对](scripts/evaluation/prepare.py) · [图文推理](scripts/evaluation/run.py) · [评分与对比](scripts/evaluation/score.py)
+
+本轮以仓库的 3,000 条记录为全量输入，与第 02 组 v19 浏览页逐 ID 核对。配图、选项及评分键采用仓库修订版，选项图片从 v19 的对应路径读取。四个本地模型均使用 Qwen3.5 原始量化权重与配套视觉投影。外部文字题库仅用于验证。
+
+每份答卷保留 3,000 个 ID。2,121 道单选、多选和填空题有统一自动评分规则，282 道简答单列待评，597 道数据缺口单列待核。报告分别列出全量请求、可评分题覆盖率、三类题型宏平均及共同有效样本成绩。评分键、题库副本和原始答卷保存在本机评测目录。
+
 ## 课程复核版下载
 
 - [v18.1 发布页](https://github.com/suibian200605-debug/K12-ScienceBench/releases/tag/v0.1.1-teacher-review-v18) · [处理后的题库主包](https://github.com/suibian200605-debug/K12-ScienceBench/releases/download/v0.1.1-teacher-review-v18/K12-ScienceBench-teacher-review-v18.1.zip) · [SHA-256 校验文件](https://github.com/suibian200605-debug/K12-ScienceBench/releases/download/v0.1.1-teacher-review-v18/SHA256SUMS.txt)
