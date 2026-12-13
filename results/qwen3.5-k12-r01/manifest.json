@@ -139,6 +139,24 @@
           "sha256": "578a5b0e916247780b1261a012caf2be9ce1860848d43d9801a96c017182e9a6"
         }
       ]
+    },
+    {
+      "model": "4b",
+      "records": 500,
+      "formal": null,
+      "formal_sha256": null,
+      "parts": [
+        {
+          "file": "records/4b/0001-0250.jsonl",
+          "count": 250,
+          "sha256": "2c0a6ce22da9aadaaa50f3368e107a911284775dfd7e1a1c83b9d90cc2c71980"
+        },
+        {
+          "file": "records/4b/0251-0500.jsonl",
+          "count": 250,
+          "sha256": "9527db1fb6ee9b955a028709a4e60fd9e1134cf701f37273cae1c96bd46bf1cf"
+        }
+      ]
     }
   ]
 }
