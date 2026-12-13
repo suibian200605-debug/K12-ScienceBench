@@ -1,0 +1,61 @@
+{
+  "run_id": "k12-r01",
+  "expected_per_model": 3000,
+  "blind_sha256": "7664b8dec5ae74231143ecbb9e1b5efbe3ba5970c7450815859c8c9da20db997",
+  "scorer_sha256": "ad3094ae37b7a67066671dd19c6c3c7fd256d934070a9eb6fc2515ceb1859f41",
+  "models": [
+    {
+      "model": "0.8b",
+      "records": 2250,
+      "formal": null,
+      "formal_sha256": null,
+      "parts": [
+        {
+          "file": "records/0.8b/0001-0250.jsonl",
+          "count": 250,
+          "sha256": "1b00083560bc8af904f18aea729fdd063ffecd5a3da90237769bf6aa3531d9d8"
+        },
+        {
+          "file": "records/0.8b/0251-0500.jsonl",
+          "count": 250,
+          "sha256": "6fb7a45151ff6d11fd0910558989a306ffa0835b257707f2faf53c44cfc062c6"
+        },
+        {
+          "file": "records/0.8b/0501-0750.jsonl",
+          "count": 250,
+          "sha256": "b31436750a5097ff9818ea50d6ecce02618782bd9f1349e7818e794fce0f8ecf"
+        },
+        {
+          "file": "records/0.8b/0751-1000.jsonl",
+          "count": 250,
+          "sha256": "7517de6bc60bf5155573f180e9144646ef1010c3d46a050caa8016160e5a76c6"
+        },
+        {
+          "file": "records/0.8b/1001-1250.jsonl",
+          "count": 250,
+          "sha256": "8eed9d801972460782b00cbe66b93aa91ab61d1b1b47289be298b8c4be9729c9"
+        },
+        {
+          "file": "records/0.8b/1251-1500.jsonl",
+          "count": 250,
+          "sha256": "bc8579781772eb780d06ca6485a75e9ae9e1885ee310286973bb49d120242da6"
+        },
+        {
+          "file": "records/0.8b/1501-1750.jsonl",
+          "count": 250,
+          "sha256": "69527bf0be8a9844801ff3f87739a32cc75aabdb911b045df51786c75873bb3e"
+        },
+        {
+          "file": "records/0.8b/1751-2000.jsonl",
+          "count": 250,
+          "sha256": "4fbe875590e94974d7604065b91f32e644719351d7091455195e79274f7d7d88"
+        },
+        {
+          "file": "records/0.8b/2001-2250.jsonl",
+          "count": 250,
+          "sha256": "f961fb6548037427a88445fe9a61f4cf0726ef2fa8515050cfe47ed67ff210bc"
+        }
+      ]
+    }
+  ]
+}

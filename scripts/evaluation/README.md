@@ -44,3 +44,10 @@
 
     python scripts/evaluation/remote.py import --archive results27.zip --work "<本机工作目录>" --out "<合并结果目录>"
     python scripts/evaluation/publish.py --work "<本机工作目录>" --out "<合并结果目录>" --sizes 0.8b 2b 4b 9b 27b
+## 导出 GitHub 逐题结果
+
+    python scripts/evaluation/export_records.py --work "<本机工作目录>" --out "<结果目录>" --dest "results/qwen3.5-k12-r01"
+
+每个 JSONL 文件含 250 个原题 ID 的模型原始输出、解析后的预测、得分、异常或失分原因、输入图片数量及请求统计。原文达到生成上限时仍保留。原始回答和正式 Predictions 可以通过 id 对照。命令仅生成本地文件，完成 publish.py 的独立校验后再运行一次即可补齐正式答卷、对照表和完整性清单。
+
+本轮的[逐题作答与评测进度](../../results/qwen3.5-k12-r01/README.md)随各模型出卷更新。

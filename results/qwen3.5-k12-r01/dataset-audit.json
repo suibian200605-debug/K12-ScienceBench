@@ -1,0 +1,77 @@
+{
+  "commit": "05326d9e7407dc94d8466ef8703796d638d7f298",
+  "questions_sha256": "5ea816216dcd70aa964189d31defc78dd324f616be84b2c6c63ba2de9aaee36d",
+  "valid_sha256": "dc5759a8a416551cf31f7f5df1e3f6aabb784c605d78a6d8ea8fdbf6ccac9617",
+  "v19_source_sha256": "86e2719baddedef4a216263eb75a72f8db211e28afeff41e5b781c8f443a8475",
+  "v19_groups": {
+    "rows": 575,
+    "layout_pending": 1810,
+    "blocked": 615
+  },
+  "v19_ids_equal": true,
+  "v19_differences_repository_canonical": {
+    "img_url": 1275,
+    "answers": 4,
+    "choices": 15
+  },
+  "count": 3000,
+  "template_valid": 2403,
+  "files": {
+    "repo": 1588,
+    "v19_option": 157,
+    "filename_differs_from_sha": 71
+  },
+  "unique_images": 1739,
+  "images_per_item": {
+    "1": 1509,
+    "0": 1429,
+    "2": 16,
+    "5": 27,
+    "4": 12,
+    "3": 7
+  },
+  "image_groups": {
+    "仅题干图": 1528,
+    "无图": 1429,
+    "题干和选项图": 33,
+    "仅选项图": 10
+  },
+  "all_missing_gold": 509,
+  "groups": {
+    "reason": {
+      "auto": 2121,
+      "manual_review": 282,
+      "missing_choices": 83,
+      "no_key": 411,
+      "unknown_type": 103
+    },
+    "stage": {
+      "高中": 3000
+    },
+    "subject": {
+      "物理": 1000,
+      "化学": 1000,
+      "生物": 1000
+    },
+    "question_type": {
+      "single_choice": 1873,
+      "multiple_choice": 256,
+      "short_answer": 609,
+      "fill_blank": 159,
+      "untyped": 103
+    },
+    "modality": {
+      "图文": 1571,
+      "纯文字": 1429
+    },
+    "figure_review": {
+      "独立配图": 289,
+      "合格": 633,
+      "无图": 742,
+      "不合格-已回退": 695,
+      "夹带文字": 641
+    }
+  },
+  "blind_sha256": "7664b8dec5ae74231143ecbb9e1b5efbe3ba5970c7450815859c8c9da20db997",
+  "key_sha256": "00047bbe627929f9403fcb3962008f17b899e37fcd8b228879dc4980d2bf052f"
+}
