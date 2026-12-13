@@ -74,9 +74,9 @@
     },
     {
       "model": "2b",
-      "records": 2250,
-      "formal": null,
-      "formal_sha256": null,
+      "records": 3000,
+      "formal": "Predictions_qwen3.5-2b_k12-r01.json",
+      "formal_sha256": "0c629953ee2e3c6c0122ad55ffdb567b82cf0639fd010b5ab4120b909f7a5c78",
       "parts": [
         {
           "file": "records/2b/0001-0250.jsonl",
@@ -122,6 +122,21 @@
           "file": "records/2b/2001-2250.jsonl",
           "count": 250,
           "sha256": "571d31c1fea01ad07d08f773e11c9f1b85188be16fcd1fa8a5cfeaad50036ce1"
+        },
+        {
+          "file": "records/2b/2251-2500.jsonl",
+          "count": 250,
+          "sha256": "8a91779fb99f6d741d5ea42f4b5ada092dfa13a1af3842f3fb2fd1c0e87a33a1"
+        },
+        {
+          "file": "records/2b/2501-2750.jsonl",
+          "count": 250,
+          "sha256": "ecabc4612bd72cfc3a7c26669cb38b94fc234e9e9b752ae27ec08c2a328198f3"
+        },
+        {
+          "file": "records/2b/2751-3000.jsonl",
+          "count": 250,
+          "sha256": "578a5b0e916247780b1261a012caf2be9ce1860848d43d9801a96c017182e9a6"
         }
       ]
     }
