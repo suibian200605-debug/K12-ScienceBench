@@ -9,7 +9,16 @@
 3. 选择官方 PyTorch GPU 镜像，Linux x86_64、Ubuntu 24.04、Python 3.12，优先选择 CUDA 12.8。镜像名中可查找 py312 和 ubuntu24.04。包内程序依赖 glibc 2.38 及以上。若只有 Ubuntu 24.04 的 CUDA 13 镜像，启动脚本会尝试在项目子目录补齐缺少的 CUDA 12 运行库，保留镜像原有环境。[官方镜像说明](https://help.aliyun.com/zh/pai/pai-official-mirror)
 4. 保持可访问公网下载公开模型，无需映射推理服务端口。预先设置费用提醒，留意当前账户免费额度和用尽后的计费方式。实例运行即可能产生费用，关闭网页不会停止计费。[计费说明](https://help.aliyun.com/zh/pai/product-overview/dsw-billing-description)
 
-## 上传与启动
+## Ubuntu 22.04 的 ModelScope GPU 镜像
+
+如果已经使用 Ubuntu 22.04、Python 3.12 和 CUDA 13 的 A10 开发机，可以在项目目录解包兼容库。此路径适用于本文的 3,000 题上传包，勿与下方原版启动器同时运行。建议至少留出 45 GiB 空间用于分块、合并和校验。
+
+1. 在 JupyterLab 的 `/mnt/workspace` 放置私有的 `K12-27B-DSW.zip`，确认包的来源和 SHA-256 后解压到 `k12` 目录。确认 `k12/launch.py` 存在。将 [k12_27b.py](k12_27b.py) 和 [K12-27B.ipynb](K12-27B.ipynb) 下载原文件放在同一级 `/mnt/workspace` 下。须保留 LF 换行，笔记本会核对脚本摘要。
+2. 打开笔记本，运行第一格查看进度，第二格启动或续跑，第三格刷新进度。也可以在工作目录执行 `python3 k12_27b.py stage` 仅下载及校验，再执行 `python3 k12_27b.py start` 排队启动评测。`python3 k12_27b.py status` 显示当前状态。重复启动会检查现有任务锁。
+3. 程序用系统的 Ubuntu 签名密钥校验软件源索引，按摘要验证 glibc、C++、CUDA 12.8 组件和两份权重。兼容库只供推理进程使用。推理入口、实际引擎和动态加载器的摘要见 `k12/runtime-info.json`。下载与启动日志分别为 `k12/stage.log` 和 `k12/job.log`。若进程中止，查看日志后重新运行前两格。重新打开笔记本后先运行第一格。
+4. 一旦生成 `k12/results27-r02.zip`，按下方“结果回传”操作。程序不会代为停止实例。若实例因闲置关机，请检查剩余试用额度再重启，已写入的分块和每道作答可复用。
+
+## Ubuntu 24.04 上传与启动
 
 将 K12-27B-DSW.zip 整包上传至 DSW 工作目录，在同一目录打开终端。可用 ls 查看当前目录。只需在首次使用时解压。[上传与下载文件](https://help.aliyun.com/zh/pai/upload-or-download-data-files)
 
