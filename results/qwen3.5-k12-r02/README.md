@@ -14,6 +14,7 @@
 | 2B | 3000 / 3000 | [逐题记录](records/2b/) | [下载答卷](Predictions_qwen3.5-2b_k12-r02.json) |
 | 4B | 3000 / 3000 | [逐题记录](records/4b/) | [下载答卷](Predictions_qwen3.5-4b_k12-r02.json) |
 | 9B | 3000 / 3000 | [逐题记录](records/9b/) | [下载答卷](Predictions_qwen3.5-9b_k12-r02.json) |
+| 27B | 2500 / 3000 | [逐题记录](records/27b/) | 运行中 |
 
 27B 尚无完整回传结果，未列入成绩。
 
