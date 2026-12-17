@@ -30,6 +30,12 @@
 图像题用 `with_figures.jsonl`，纯文字题用 `text_only.jsonl`。
 `meta_data.question_crop_evidence` 是整题截图，仅作复核证据，不是题干配图。
 
+## DeepSeek Flash 图文评测
+
+[直接作答与低强度思考](results/deepseek-k12-r02/README.md) · [逐题输出与评分](results/deepseek-k12-r02/records/) · [同题对比](results/deepseek-k12-r02/comparison.json) · [复现与核验](scripts/evaluation_deepseek/README.md)
+
+两种设置分别归档，使用与 Qwen3.5 第二轮相同的题面、图片和评分规则。对照表列出题型宏平均、有效作答准确率和覆盖率。配对统计只比较双方都有有效作答的同一批题。
+
 ## Qwen3.5 图文评测
 
 [首轮逐题结果](results/qwen3.5-k12-r01/README.md) · [第二轮逐题结果](results/qwen3.5-k12-r02/README.md) · [外部文字验证集对照](results/qwen3.5-dev-r02/README.md) · [图文验证与输入顺序对照](results/qwen3.5-vision-dev/README.md) · [运行说明与评分规则](scripts/evaluation/README.md) · [输入核对](scripts/evaluation/prepare.py) · [图文推理](scripts/evaluation/run.py) · [评分与对比](scripts/evaluation/score.py)
