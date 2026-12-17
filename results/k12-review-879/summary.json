@@ -1,0 +1,72 @@
+{
+  "model": "deepseek-flash",
+  "scope": 879,
+  "main_score_change": 0,
+  "questions_sha256": "7664b8dec5ae74231143ecbb9e1b5efbe3ba5970c7450815859c8c9da20db997",
+  "original_gold_sha256": "00047bbe627929f9403fcb3962008f17b899e37fcd8b228879dc4980d2bf052f",
+  "stages": {
+    "solve": 879,
+    "review": 879,
+    "review_retry": 2,
+    "crop": 645
+  },
+  "parse": {
+    "ok": 2388,
+    "suffix": 13,
+    "retry": 2
+  },
+  "counts": {
+    "original": 119,
+    "pending": 703,
+    "provisional": 57
+  },
+  "decision": {
+    "original": 119,
+    "figure": 40,
+    "input": 463,
+    "uncertain": 39,
+    "crop_risk": 9,
+    "hold": 23,
+    "options": 75,
+    "consensus": 29,
+    "type": 13,
+    "provisional": 57,
+    "evidence": 12
+  },
+  "subjects": {
+    "化学": {
+      "original": 9,
+      "pending": 257,
+      "provisional": 18
+    },
+    "物理": {
+      "original": 84,
+      "pending": 270,
+      "provisional": 18
+    },
+    "生物": {
+      "original": 26,
+      "pending": 176,
+      "provisional": 21
+    }
+  },
+  "reasons": {
+    "manual_review": {
+      "original": 119,
+      "pending": 163
+    },
+    "missing_choices": {
+      "pending": 83
+    },
+    "no_key": {
+      "pending": 404,
+      "provisional": 7
+    },
+    "unknown_type": {
+      "provisional": 50,
+      "pending": 53
+    }
+  },
+  "options_candidates": 64,
+  "scan_candidates": 24
+}
