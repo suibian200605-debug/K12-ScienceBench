@@ -68,29 +68,104 @@
           "truncated": 1
         }
       }
+    },
+    "4b": {
+      "original": {
+        "expected": 119,
+        "valid": 110,
+        "correct": 6,
+        "incorrect": 104,
+        "ungraded": 9,
+        "accuracy": 0.05454545454545454,
+        "coverage": 0.9243697478991597,
+        "ungraded_by_reason": {
+          "judge_review": 9
+        }
+      },
+      "provisional": {
+        "expected": 57,
+        "valid": 51,
+        "correct": 40,
+        "incorrect": 11,
+        "ungraded": 6,
+        "accuracy": 0.7843137254901961,
+        "coverage": 0.8947368421052632,
+        "ungraded_by_reason": {
+          "invalid_format": 4,
+          "judge_review": 1,
+          "truncated": 1
+        }
+      }
+    },
+    "9b": {
+      "original": {
+        "expected": 119,
+        "valid": 104,
+        "correct": 14,
+        "incorrect": 90,
+        "ungraded": 15,
+        "accuracy": 0.1346153846153846,
+        "coverage": 0.8739495798319328,
+        "ungraded_by_reason": {
+          "judge_review": 8,
+          "truncated": 7
+        }
+      },
+      "provisional": {
+        "expected": 57,
+        "valid": 56,
+        "correct": 50,
+        "incorrect": 6,
+        "ungraded": 1,
+        "accuracy": 0.8928571428571429,
+        "coverage": 0.9824561403508771,
+        "ungraded_by_reason": {
+          "judge_review": 1
+        }
+      }
     }
   },
   "paired": {
     "original": {
-      "common_n": 83,
+      "common_n": 73,
       "models": {
         "0.8b": {
-          "expected": 83,
-          "valid": 83,
+          "expected": 73,
+          "valid": 73,
           "correct": 0,
-          "incorrect": 83,
+          "incorrect": 73,
           "ungraded": 0,
           "accuracy": 0.0,
           "coverage": 1.0,
           "ungraded_by_reason": {}
         },
         "2b": {
-          "expected": 83,
-          "valid": 83,
+          "expected": 73,
+          "valid": 73,
           "correct": 0,
-          "incorrect": 83,
+          "incorrect": 73,
           "ungraded": 0,
           "accuracy": 0.0,
+          "coverage": 1.0,
+          "ungraded_by_reason": {}
+        },
+        "4b": {
+          "expected": 73,
+          "valid": 73,
+          "correct": 6,
+          "incorrect": 67,
+          "ungraded": 0,
+          "accuracy": 0.0821917808219178,
+          "coverage": 1.0,
+          "ungraded_by_reason": {}
+        },
+        "9b": {
+          "expected": 73,
+          "valid": 73,
+          "correct": 14,
+          "incorrect": 59,
+          "ungraded": 0,
+          "accuracy": 0.1917808219178082,
           "coverage": 1.0,
           "ungraded_by_reason": {}
         }
@@ -118,12 +193,34 @@
           "accuracy": 0.7419354838709677,
           "coverage": 1.0,
           "ungraded_by_reason": {}
+        },
+        "4b": {
+          "expected": 31,
+          "valid": 31,
+          "correct": 25,
+          "incorrect": 6,
+          "ungraded": 0,
+          "accuracy": 0.8064516129032258,
+          "coverage": 1.0,
+          "ungraded_by_reason": {}
+        },
+        "9b": {
+          "expected": 31,
+          "valid": 31,
+          "correct": 29,
+          "incorrect": 2,
+          "ungraded": 0,
+          "accuracy": 0.9354838709677419,
+          "coverage": 1.0,
+          "ungraded_by_reason": {}
         }
       }
     }
   },
   "sha256": {
     "0.8b.jsonl": "10b935d60464922277b9a92d88d4c170c75152bd88568579dd2df9ada8d4a378",
-    "2b.jsonl": "c3afba2cbb5a7ffcaff3185b8b8cbc6556b403a44133e3abcd7744ac15d5fdb7"
+    "2b.jsonl": "c3afba2cbb5a7ffcaff3185b8b8cbc6556b403a44133e3abcd7744ac15d5fdb7",
+    "4b.jsonl": "15a02d3a5195c21dd4ce7d98d28b004d6a21e11d551a3b07374139ac52e0e898",
+    "9b.jsonl": "eae1c94142791ec936f00fc7b859a27ae23c60eb058fdc04e88ce1f132caa9c3"
   }
 }
