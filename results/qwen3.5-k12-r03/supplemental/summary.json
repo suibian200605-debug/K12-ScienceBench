@@ -40,17 +40,55 @@
           "truncated": 1
         }
       }
+    },
+    "2b": {
+      "original": {
+        "expected": 119,
+        "valid": 104,
+        "correct": 0,
+        "incorrect": 104,
+        "ungraded": 15,
+        "accuracy": 0.0,
+        "coverage": 0.8739495798319328,
+        "ungraded_by_reason": {
+          "judge_review": 8,
+          "truncated": 7
+        }
+      },
+      "provisional": {
+        "expected": 57,
+        "valid": 48,
+        "correct": 32,
+        "incorrect": 16,
+        "ungraded": 9,
+        "accuracy": 0.6666666666666666,
+        "coverage": 0.8421052631578947,
+        "ungraded_by_reason": {
+          "invalid_format": 8,
+          "truncated": 1
+        }
+      }
     }
   },
   "paired": {
     "original": {
-      "common_n": 93,
+      "common_n": 83,
       "models": {
         "0.8b": {
-          "expected": 93,
-          "valid": 93,
+          "expected": 83,
+          "valid": 83,
           "correct": 0,
-          "incorrect": 93,
+          "incorrect": 83,
+          "ungraded": 0,
+          "accuracy": 0.0,
+          "coverage": 1.0,
+          "ungraded_by_reason": {}
+        },
+        "2b": {
+          "expected": 83,
+          "valid": 83,
+          "correct": 0,
+          "incorrect": 83,
           "ungraded": 0,
           "accuracy": 0.0,
           "coverage": 1.0,
@@ -59,15 +97,25 @@
       }
     },
     "provisional": {
-      "common_n": 34,
+      "common_n": 31,
       "models": {
         "0.8b": {
-          "expected": 34,
-          "valid": 34,
-          "correct": 24,
-          "incorrect": 10,
+          "expected": 31,
+          "valid": 31,
+          "correct": 23,
+          "incorrect": 8,
           "ungraded": 0,
-          "accuracy": 0.7058823529411765,
+          "accuracy": 0.7419354838709677,
+          "coverage": 1.0,
+          "ungraded_by_reason": {}
+        },
+        "2b": {
+          "expected": 31,
+          "valid": 31,
+          "correct": 23,
+          "incorrect": 8,
+          "ungraded": 0,
+          "accuracy": 0.7419354838709677,
           "coverage": 1.0,
           "ungraded_by_reason": {}
         }
@@ -75,6 +123,7 @@
     }
   },
   "sha256": {
-    "0.8b.jsonl": "10b935d60464922277b9a92d88d4c170c75152bd88568579dd2df9ada8d4a378"
+    "0.8b.jsonl": "10b935d60464922277b9a92d88d4c170c75152bd88568579dd2df9ada8d4a378",
+    "2b.jsonl": "c3afba2cbb5a7ffcaff3185b8b8cbc6556b403a44133e3abcd7744ac15d5fdb7"
   }
 }
