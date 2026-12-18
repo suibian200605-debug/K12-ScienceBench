@@ -1,0 +1,80 @@
+{
+  "config": {
+    "protocol": "supplemental-r03-1",
+    "model": "deepseek-flash",
+    "blind_sha256": "7664b8dec5ae74231143ecbb9e1b5efbe3ba5970c7450815859c8c9da20db997",
+    "pack_sha256": "3cc6c5fb7033232eda31f9c0e690fb1f453d646e6f88802c2e2a7cbea4b8d0e9",
+    "prompts": [
+      "477dd79c4de9aff2caecc0a0e644151e65ea6246a9814aeb4752546f0ef014e6",
+      "dce32ea03f928d7c54dacde24a7c4eac064d6b52bf3079b22e96b653491f8c20"
+    ],
+    "decision": "two independent requests to same model, require agreement"
+  },
+  "run_id": "k12-r03",
+  "models": {
+    "0.8b": {
+      "original": {
+        "expected": 119,
+        "valid": 93,
+        "correct": 0,
+        "incorrect": 93,
+        "ungraded": 26,
+        "accuracy": 0.0,
+        "coverage": 0.7815126050420168,
+        "ungraded_by_reason": {
+          "truncated": 19,
+          "judge_review": 7
+        }
+      },
+      "provisional": {
+        "expected": 57,
+        "valid": 34,
+        "correct": 24,
+        "incorrect": 10,
+        "ungraded": 23,
+        "accuracy": 0.7058823529411765,
+        "coverage": 0.5964912280701754,
+        "ungraded_by_reason": {
+          "invalid_format": 21,
+          "judge_review": 1,
+          "truncated": 1
+        }
+      }
+    }
+  },
+  "paired": {
+    "original": {
+      "common_n": 93,
+      "models": {
+        "0.8b": {
+          "expected": 93,
+          "valid": 93,
+          "correct": 0,
+          "incorrect": 93,
+          "ungraded": 0,
+          "accuracy": 0.0,
+          "coverage": 1.0,
+          "ungraded_by_reason": {}
+        }
+      }
+    },
+    "provisional": {
+      "common_n": 34,
+      "models": {
+        "0.8b": {
+          "expected": 34,
+          "valid": 34,
+          "correct": 24,
+          "incorrect": 10,
+          "ungraded": 0,
+          "accuracy": 0.7058823529411765,
+          "coverage": 1.0,
+          "ungraded_by_reason": {}
+        }
+      }
+    }
+  },
+  "sha256": {
+    "0.8b.jsonl": "10b935d60464922277b9a92d88d4c170c75152bd88568579dd2df9ada8d4a378"
+  }
+}
