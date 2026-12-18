@@ -1,0 +1,46 @@
+{
+  "dataset": "K12-ScienceBench",
+  "version": "2026-12-02",
+  "records": 2271,
+  "rejected": 729,
+  "by_subject": {
+    "物理": 740,
+    "化学": 731,
+    "生物": 800
+  },
+  "by_grade": {
+    "12": 2246,
+    "10": 25
+  },
+  "by_type": {
+    "single": 1743,
+    "multiple": 243,
+    "short": 232,
+    "blank": 53
+  },
+  "with_images": 2235,
+  "reject_reasons": {
+    "content_hold": 40,
+    "options_missing": 105,
+    "grade_unknown": 99,
+    "answer_missing": 584,
+    "type_unknown": 104
+  },
+  "notes": {
+    "options_from_stem": 23
+  },
+  "files": {
+    "questions.jsonl": {
+      "sha256": "ccd74fd72fec1035b1b6e945518fca41b10f2ec022b46ff4043f513dbe6b9cdc",
+      "bytes": 2545169
+    },
+    "problems.jsonl": {
+      "sha256": "96ca82e294edac7428fddfdacdb6a52e19fc7cf514b9b705bd11584e0d186337",
+      "bytes": 289042
+    },
+    "questions.csv": {
+      "sha256": "0a70cc311a78fa03abfbec551ded6a15b027235bdb05ae75a669b5edbf967c7b",
+      "bytes": 2223016
+    }
+  }
+}
