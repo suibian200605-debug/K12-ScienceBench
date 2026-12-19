@@ -123,49 +123,86 @@
           "judge_review": 1
         }
       }
+    },
+    "27b": {
+      "original": {
+        "expected": 119,
+        "valid": 108,
+        "correct": 30,
+        "incorrect": 78,
+        "ungraded": 11,
+        "accuracy": 0.2777777777777778,
+        "coverage": 0.907563025210084,
+        "ungraded_by_reason": {
+          "judge_review": 8,
+          "truncated": 3
+        }
+      },
+      "provisional": {
+        "expected": 57,
+        "valid": 55,
+        "correct": 54,
+        "incorrect": 1,
+        "ungraded": 2,
+        "accuracy": 0.9818181818181818,
+        "coverage": 0.9649122807017544,
+        "ungraded_by_reason": {
+          "judge_review": 2
+        }
+      }
     }
   },
   "paired": {
     "original": {
-      "common_n": 73,
+      "common_n": 70,
       "models": {
         "0.8b": {
-          "expected": 73,
-          "valid": 73,
+          "expected": 70,
+          "valid": 70,
           "correct": 0,
-          "incorrect": 73,
+          "incorrect": 70,
           "ungraded": 0,
           "accuracy": 0.0,
           "coverage": 1.0,
           "ungraded_by_reason": {}
         },
         "2b": {
-          "expected": 73,
-          "valid": 73,
+          "expected": 70,
+          "valid": 70,
           "correct": 0,
-          "incorrect": 73,
+          "incorrect": 70,
           "ungraded": 0,
           "accuracy": 0.0,
           "coverage": 1.0,
           "ungraded_by_reason": {}
         },
         "4b": {
-          "expected": 73,
-          "valid": 73,
+          "expected": 70,
+          "valid": 70,
           "correct": 6,
-          "incorrect": 67,
+          "incorrect": 64,
           "ungraded": 0,
-          "accuracy": 0.0821917808219178,
+          "accuracy": 0.08571428571428572,
           "coverage": 1.0,
           "ungraded_by_reason": {}
         },
         "9b": {
-          "expected": 73,
-          "valid": 73,
+          "expected": 70,
+          "valid": 70,
           "correct": 14,
-          "incorrect": 59,
+          "incorrect": 56,
           "ungraded": 0,
-          "accuracy": 0.1917808219178082,
+          "accuracy": 0.2,
+          "coverage": 1.0,
+          "ungraded_by_reason": {}
+        },
+        "27b": {
+          "expected": 70,
+          "valid": 70,
+          "correct": 22,
+          "incorrect": 48,
+          "ungraded": 0,
+          "accuracy": 0.3142857142857143,
           "coverage": 1.0,
           "ungraded_by_reason": {}
         }
@@ -213,6 +250,16 @@
           "accuracy": 0.9354838709677419,
           "coverage": 1.0,
           "ungraded_by_reason": {}
+        },
+        "27b": {
+          "expected": 31,
+          "valid": 31,
+          "correct": 30,
+          "incorrect": 1,
+          "ungraded": 0,
+          "accuracy": 0.967741935483871,
+          "coverage": 1.0,
+          "ungraded_by_reason": {}
         }
       }
     }
@@ -221,6 +268,7 @@
     "0.8b.jsonl": "10b935d60464922277b9a92d88d4c170c75152bd88568579dd2df9ada8d4a378",
     "2b.jsonl": "c3afba2cbb5a7ffcaff3185b8b8cbc6556b403a44133e3abcd7744ac15d5fdb7",
     "4b.jsonl": "15a02d3a5195c21dd4ce7d98d28b004d6a21e11d551a3b07374139ac52e0e898",
-    "9b.jsonl": "eae1c94142791ec936f00fc7b859a27ae23c60eb058fdc04e88ce1f132caa9c3"
+    "9b.jsonl": "eae1c94142791ec936f00fc7b859a27ae23c60eb058fdc04e88ce1f132caa9c3",
+    "27b.jsonl": "4c4f8e21f49a7cd1e8624f235d7545960340f4135ec0bf56a6ef827ef366f197"
   }
 }
